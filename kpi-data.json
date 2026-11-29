@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-28T23:55:17-03:00",
+  "actualizado": "2026-11-29T13:30:06-03:00",
   "reportes": [
     {
       "id": "BOT-20261125-002",
@@ -200,6 +200,46 @@
       "consultas": 4,
       "proyeccion": "2 h",
       "ultimo_estado": "En 2 horas será su atención"
+    },
+    {
+      "id": "BOT-20261129-011",
+      "reportado_por": "Supervisor Concentradora",
+      "hora": "2026-11-29T08:05:56-03:00",
+      "equipo": "Cargador Komatsu WA-320-6",
+      "codigo": "C-28",
+      "hora_reporte": "2026-11-29T08:05:56-03:00",
+      "detalle": "el equipo presenta ruidos de cruzeta en cardan por favor muchachos necesitamos requar",
+      "patente": "N/A",
+      "area": "Trinchera",
+      "usuario": "Danilo codoceo",
+      "estado": "fuera de servicio",
+      "hora_operativo": null,
+      "declarado_por": "",
+      "hora_ultima_respuesta": "2026-11-29T08:22:53-03:00",
+      "respuestas": 1,
+      "consultas": 0,
+      "proyeccion": "4 h",
+      "ultimo_estado": "Buen día 4 horas para su atención ."
+    },
+    {
+      "id": "BOT-20261129-012",
+      "reportado_por": "🥱",
+      "hora": "2026-11-29T10:07:21-03:00",
+      "equipo": "Excavadora Caterpillar CATERPILLAR 333",
+      "codigo": "EXA-02",
+      "hora_reporte": "2026-11-29T10:07:21-03:00",
+      "detalle": "Presencia de testigo de agua en el separador de combustible",
+      "patente": "N/A",
+      "area": "Piscina 7K",
+      "usuario": "Felipe Cortes",
+      "estado": "fuera de servicio",
+      "hora_operativo": null,
+      "declarado_por": "",
+      "hora_ultima_respuesta": "2026-11-29T10:15:56-03:00",
+      "respuestas": 1,
+      "consultas": 0,
+      "proyeccion": "4 h",
+      "ultimo_estado": "Buen día Yohan . En 4 horas será atendido si requerimiento."
     }
   ]
 }
