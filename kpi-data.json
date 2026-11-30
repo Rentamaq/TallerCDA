@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-30T13:05:23-03:00",
+  "actualizado": "2026-11-30T13:53:08-03:00",
   "reportes": [
     {
       "id": "BOT-20261125-002",
@@ -275,11 +275,11 @@
       "estado": "fuera de servicio",
       "hora_operativo": null,
       "declarado_por": "",
-      "hora_ultima_respuesta": "2026-11-30T10:12:08-03:00",
+      "hora_ultima_respuesta": "2026-11-30T13:41:58-03:00",
       "respuestas": 1,
-      "consultas": 1,
-      "proyeccion": "3 h",
-      "ultimo_estado": "3 horas será atendido equipo."
+      "consultas": 3,
+      "proyeccion": "lunes, 30 nov, 3:41 p. m.",
+      "ultimo_estado": "En 2 horas será atendido equipo."
     },
     {
       "id": "BOT-20261130-015",
@@ -308,15 +308,18 @@
       "equipo": "Excavadora Komatsu PC300",
       "codigo": "EXA-19",
       "hora_reporte": "2026-11-30T12:08:38-03:00",
-      "detalle": "Declarada f/s en reporte de horómetros (horómetro 4267); sin detalle de falla",
+      "detalle": "Equipo fuera de servicio por falta de pica roca",
       "patente": "THYG-91",
       "area": "piscina 7000",
       "usuario": "f e r n a n d a",
       "estado": "fuera de servicio",
       "hora_operativo": null,
       "declarado_por": "",
-      "respuestas": 0,
-      "consultas": 0
+      "hora_ultima_respuesta": "2026-11-30T13:41:17-03:00",
+      "respuestas": 2,
+      "consultas": 2,
+      "proyeccion": "jueves, 3 dic, 1:41 p. m.",
+      "ultimo_estado": "3 días para su instalación de martillo hidráulico."
     }
   ]
 }
