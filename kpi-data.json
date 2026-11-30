@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-30T10:02:11-03:00",
+  "actualizado": "2026-11-30T10:11:56-03:00",
   "reportes": [
     {
       "id": "BOT-20261125-002",
@@ -277,7 +277,7 @@
       "declarado_por": "",
       "hora_ultima_respuesta": null,
       "respuestas": 0,
-      "consultas": 0,
+      "consultas": 1,
       "proyeccion": "",
       "ultimo_estado": ""
     },
