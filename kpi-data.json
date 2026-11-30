@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-30T12:22:30-03:00",
+  "actualizado": "2026-11-30T13:05:23-03:00",
   "reportes": [
     {
       "id": "BOT-20261125-002",
@@ -75,11 +75,11 @@
       "estado": "fuera de servicio",
       "hora_operativo": null,
       "declarado_por": "",
-      "hora_ultima_respuesta": "2026-11-27T16:42:20-03:00",
+      "hora_ultima_respuesta": "2026-11-30T12:50:04-03:00",
       "respuestas": 5,
-      "consultas": 15,
-      "proyeccion": "lunes, 30 nov, 12:00 p. m.",
-      "ultimo_estado": "3 días para reparación"
+      "consultas": 16,
+      "proyeccion": "miércoles, 2 dic, 12:50 p. m.",
+      "ultimo_estado": "2 días para su atención."
     },
     {
       "id": "BOT-20261126-005",
