@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-30T13:56:16-03:00",
+  "actualizado": "2026-11-30T15:45:36-03:00",
   "reportes": [
     {
       "id": "BOT-20261125-002",
@@ -277,7 +277,7 @@
       "declarado_por": "",
       "hora_ultima_respuesta": "2026-11-30T13:41:58-03:00",
       "respuestas": 1,
-      "consultas": 3,
+      "consultas": 4,
       "proyeccion": "lunes, 30 nov, 3:41 p. m.",
       "ultimo_estado": "En 2 horas será atendido equipo."
     },
@@ -320,6 +320,40 @@
       "consultas": 2,
       "proyeccion": "martes, 1 dic, 3:00 p. m.",
       "ultimo_estado": "3 días para su instalación de martillo hidráulico."
+    },
+    {
+      "id": "BOT-20261130-017",
+      "reportado_por": "🥱",
+      "hora": "2026-11-30T15:18:00-03:00",
+      "equipo": "Camión Pluma Renault K480",
+      "codigo": "CP-A02",
+      "hora_reporte": "2026-11-30T15:18:00-03:00",
+      "detalle": "Equipo bajando a taller para cambio de luz quemada",
+      "patente": "LVFY-85",
+      "area": "stock o",
+      "usuario": "🥱",
+      "estado": "fuera de servicio",
+      "hora_operativo": null,
+      "declarado_por": "",
+      "respuestas": 0,
+      "consultas": 0
+    },
+    {
+      "id": "BOT-20261130-018",
+      "reportado_por": "f e r n a n d a",
+      "hora": "2026-11-30T15:34:15-03:00",
+      "equipo": "Excavadora Komatsu PC300",
+      "codigo": "EXA-20",
+      "hora_reporte": "2026-11-30T15:34:15-03:00",
+      "detalle": "Operador indica que le falta un perno a la zapata de la oruga",
+      "patente": "TRST-29",
+      "area": "piscina 7000",
+      "usuario": "f e r n a n d a",
+      "estado": "fuera de servicio",
+      "hora_operativo": null,
+      "declarado_por": "",
+      "respuestas": 0,
+      "consultas": 0
     }
   ]
 }
