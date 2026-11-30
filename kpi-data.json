@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-30T10:56:55-03:00",
+  "actualizado": "2026-11-30T11:06:56-03:00",
   "reportes": [
     {
       "id": "BOT-20261125-002",
@@ -295,11 +295,11 @@
       "estado": "fuera de servicio",
       "hora_operativo": null,
       "declarado_por": "",
-      "hora_ultima_respuesta": "2026-11-30T09:53:00-03:00",
-      "respuestas": 1,
-      "consultas": 2,
-      "proyeccion": "",
-      "ultimo_estado": ""
+      "hora_ultima_respuesta": "2026-11-30T11:06:10-03:00",
+      "respuestas": 2,
+      "consultas": 3,
+      "proyeccion": "jueves, 3 dic, 12:00 p. m.",
+      "ultimo_estado": "3 días de atención."
     }
   ]
 }
