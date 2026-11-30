@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-30T15:45:36-03:00",
+  "actualizado": "2026-11-30T15:56:25-03:00",
   "reportes": [
     {
       "id": "BOT-20261125-002",
@@ -223,7 +223,7 @@
     },
     {
       "id": "BOT-20261129-012",
-      "reportado_por": "🥱",
+      "reportado_por": "Johan Contreras",
       "hora": "2026-11-29T10:07:21-03:00",
       "equipo": "Excavadora Caterpillar CATERPILLAR 333",
       "codigo": "EXA-02",
@@ -303,7 +303,7 @@
     },
     {
       "id": "BOT-20261130-016",
-      "reportado_por": "f e r n a n d a",
+      "reportado_por": "Fernanda Alzamora",
       "hora": "2026-11-30T12:08:38-03:00",
       "equipo": "Excavadora Komatsu PC300",
       "codigo": "EXA-19",
@@ -311,7 +311,7 @@
       "detalle": "Equipo fuera de servicio por falta de pica roca",
       "patente": "THYG-91",
       "area": "piscina 7000",
-      "usuario": "f e r n a n d a",
+      "usuario": "Fernanda Alzamora",
       "estado": "fuera de servicio",
       "hora_operativo": null,
       "declarado_por": "",
@@ -323,7 +323,7 @@
     },
     {
       "id": "BOT-20261130-017",
-      "reportado_por": "🥱",
+      "reportado_por": "Johan Contreras",
       "hora": "2026-11-30T15:18:00-03:00",
       "equipo": "Camión Pluma Renault K480",
       "codigo": "CP-A02",
@@ -331,7 +331,7 @@
       "detalle": "Equipo bajando a taller para cambio de luz quemada",
       "patente": "LVFY-85",
       "area": "stock o",
-      "usuario": "🥱",
+      "usuario": "Johan Contreras",
       "estado": "fuera de servicio",
       "hora_operativo": null,
       "declarado_por": "",
@@ -340,7 +340,7 @@
     },
     {
       "id": "BOT-20261130-018",
-      "reportado_por": "f e r n a n d a",
+      "reportado_por": "Fernanda Alzamora",
       "hora": "2026-11-30T15:34:15-03:00",
       "equipo": "Excavadora Komatsu PC300",
       "codigo": "EXA-20",
@@ -348,7 +348,7 @@
       "detalle": "Operador indica que le falta un perno a la zapata de la oruga",
       "patente": "TRST-29",
       "area": "piscina 7000",
-      "usuario": "f e r n a n d a",
+      "usuario": "Fernanda Alzamora",
       "estado": "fuera de servicio",
       "hora_operativo": null,
       "declarado_por": "",
