@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-30T11:06:56-03:00",
+  "actualizado": "2026-11-30T11:11:56-03:00",
   "reportes": [
     {
       "id": "BOT-20261125-002",
@@ -255,11 +255,11 @@
       "estado": "fuera de servicio",
       "hora_operativo": null,
       "declarado_por": "",
-      "hora_ultima_respuesta": "2026-11-29T17:46:00-03:00",
-      "respuestas": 3,
+      "hora_ultima_respuesta": "2026-11-30T11:08:43-03:00",
+      "respuestas": 4,
       "consultas": 0,
       "proyeccion": "martes, 1 dic, 12:00 p. m.",
-      "ultimo_estado": "Reparable en faena, aprox. 2 días. Se revisa el 30/11 AM."
+      "ultimo_estado": "@133711005753549  respecto a exa-30, se revisó y se detectó la fuga. Ahora estamos en gestión de la fabricación de ellos. Porfavor ver el tema de gyg para retirar pernos de zapata y así avanzar también con el tema de reemplazo de pernos."
     },
     {
       "id": "BOT-20261130-014",
