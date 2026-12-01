@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-01T12:35:47-03:00",
+  "actualizado": "2026-12-01T12:48:02-03:00",
   "reportes": [
     {
       "id": "BOT-20261125-002",
@@ -398,7 +398,7 @@
       "declarado_por": "",
       "hora_ultima_respuesta": "2026-12-01T08:50:48-03:00",
       "respuestas": 0,
-      "consultas": 0,
+      "consultas": 2,
       "proyeccion": "",
       "ultimo_estado": "Formato completo recibido 08:50 Chile; Johan dejará la camioneta en taller cuando le avisen"
     },
@@ -420,7 +420,7 @@
       "declarado_por": "",
       "hora_ultima_respuesta": "2026-12-01T09:25:16-03:00",
       "respuestas": 0,
-      "consultas": 0,
+      "consultas": 2,
       "proyeccion": "",
       "ultimo_estado": "Reportado en Taller con formato completo (Juan Pizarro 09:25 Chile)"
     },
@@ -480,7 +480,7 @@
       "declarado_por": "",
       "hora_ultima_respuesta": "2026-12-01T11:16:35-03:00",
       "respuestas": 0,
-      "consultas": 0,
+      "consultas": 1,
       "proyeccion": "",
       "ultimo_estado": "Identificación del equipo: mini cargador\nCódigo del equipo: MCA-01\nUbicación: Planta concentrado\nHorómetro: 4887\nOperador: Manuel León\nObservación: desgaste avanzado de las 4 posiciones de neumáticos se encuentra con cortes y desgaste\nSupervisor a cargo: Juan Pizarro"
     },
@@ -498,11 +498,30 @@
       "estado": "fuera de servicio",
       "hora_operativo": null,
       "declarado_por": "",
-      "hora_ultima_respuesta": "2026-12-01T12:28:22-03:00",
+      "hora_ultima_respuesta": "2026-12-01T12:40:10-03:00",
+      "respuestas": 1,
+      "consultas": 0,
+      "proyeccion": "4 horas (hasta 16:40)",
+      "ultimo_estado": "4 horas para su revisión (Rodrigo Meza 12:40)"
+    },
+    {
+      "id": "BOT-20261201-028",
+      "reportado_por": "Claudio Cerda",
+      "hora": "2026-12-01T12:42:00-03:00",
+      "equipo": "Camioneta Toyota Hilux Dcab Mt 4X4 2.4",
+      "codigo": "CMT-108",
+      "hora_reporte": "2026-12-01T12:42:00-03:00",
+      "detalle": "Identificación del equipo: Camioneta\nCódigo del equipo: CMT-108\nUbicación: Mina\nHorómetro: 98118\nOperador: Claudio Cerda\nObservación: Equipo pasado en kilometrajes para su mantención, en 1548 kilometros\nSupervisor a cargo: Claudio Cerda",
+      "patente": "TJBW-52",
+      "area": "",
+      "usuario": "Claudio Cerda",
+      "estado": "fuera de servicio",
+      "hora_operativo": null,
+      "declarado_por": "",
       "respuestas": 0,
       "consultas": 0,
       "proyeccion": "",
-      "ultimo_estado": "Baliza mala (muro norte)"
+      "ultimo_estado": "Equipo pasado en kilometrajes para su mantención, en 1548 kilometros"
     }
   ]
 }
