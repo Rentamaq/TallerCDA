@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-01T14:10:50-03:00",
+  "actualizado": "2026-12-01T16:22:59-03:00",
   "reportes": [
     {
       "id": "BOT-20261125-002",
@@ -257,7 +257,7 @@
       "declarado_por": "",
       "hora_ultima_respuesta": "2026-12-01T13:10:33-03:00",
       "respuestas": 5,
-      "consultas": 2,
+      "consultas": 3,
       "proyeccion": "3 horas (hasta 16:10)",
       "ultimo_estado": "3 horas para terminar su reparación (Rodrigo Meza 13:10)"
     },
@@ -317,7 +317,7 @@
       "declarado_por": "",
       "hora_ultima_respuesta": "2026-11-30T13:41:17-03:00",
       "respuestas": 2,
-      "consultas": 2,
+      "consultas": 4,
       "proyeccion": "martes, 1 dic, 3:00 p. m.",
       "ultimo_estado": "3 días para su instalación de martillo hidráulico."
     },
@@ -371,14 +371,14 @@
       "patente": "LJWG-79",
       "area": "tk 42",
       "usuario": "Javier Moroso",
-      "estado": "fuera de servicio",
-      "hora_operativo": null,
-      "declarado_por": "",
-      "hora_ultima_respuesta": "2026-12-01T10:43:20-03:00",
+      "estado": "operativo",
+      "hora_operativo": "2026-12-01T15:52:48-03:00",
+      "declarado_por": "Rodrigo Meza",
+      "hora_ultima_respuesta": "2026-12-01T15:52:48-03:00",
       "respuestas": 1,
-      "consultas": 0,
+      "consultas": 1,
       "proyeccion": "Ex-14 se realizó chequeo por fuga. Paso a seguir buscar stock de repuestos en taller. 5 horas para su atención nuevamente (Rodrigo Meza, 01 Dec 10:43 Chile)",
-      "ultimo_estado": "Ex-14 se realizó chequeo por fuga. Paso a seguir buscar stock de repuestos en taller. 5 horas para su atención nuevamente (Rodrigo Meza, 01 Dec 10:43 Chile)"
+      "ultimo_estado": "@Javier Moroso Ex-14 queda operativa por reparación de fuga de aceite, más lubricación de puntos de engrase."
     },
     {
       "id": "BOT-20261201-020",
@@ -458,11 +458,11 @@
       "estado": "fuera de servicio",
       "hora_operativo": null,
       "declarado_por": "",
-      "hora_ultima_respuesta": "2026-12-01T10:11:29-03:00",
+      "hora_ultima_respuesta": "2026-12-01T15:52:49-03:00",
       "respuestas": 0,
-      "consultas": 1,
-      "proyeccion": "4 horas para su atención (Rodrigo Meza, 01 Dec 10:11 Chile)",
-      "ultimo_estado": "4 horas para su atención"
+      "consultas": 5,
+      "proyeccion": "Exa-04 ya se tomó medidas del vidrio frontal. Se debe gestionar compra para reemplazo. 4 días para su reposicion. (Rodrigo Meza, 01 Dec 15:52 Chile)",
+      "ultimo_estado": "Exa-04 ya se tomó medidas del vidrio frontal. Se debe gestionar compra para reemplazo.  4 días para su reposicion."
     },
     {
       "id": "BOT-20261201-026",
@@ -523,6 +523,66 @@
       "consultas": 0,
       "proyeccion": "1 día (hasta 2 dic 13:15)",
       "ultimo_estado": "1 día para su atención (Rodrigo Meza 13:15)"
+    },
+    {
+      "id": "BOT-20261201-029",
+      "reportado_por": "Juan Pizarro",
+      "hora": "2026-12-01T15:57:14-03:00",
+      "equipo": "Retroexcavadora John Deere 310L",
+      "codigo": "REX-18",
+      "hora_reporte": "2026-12-01T15:57:14-03:00",
+      "detalle": "Equipo con pasador de balde fuera de posición esto ya fue informado (horómetro 5279, operador Manuel Leon, ubicación Concentradora)",
+      "patente": "PKVS-29",
+      "area": "Concentradora",
+      "usuario": "Juan Pizarro",
+      "estado": "fuera de servicio",
+      "hora_operativo": null,
+      "declarado_por": "",
+      "hora_ultima_respuesta": "2026-12-01T15:57:14-03:00",
+      "respuestas": 0,
+      "consultas": 0,
+      "proyeccion": "",
+      "ultimo_estado": "Equipo con pasador de balde fuera de posición esto ya fue informado (horómetro 5279, operador Manuel Leon, ubicación Concentradora)"
+    },
+    {
+      "id": "BOT-20261201-030",
+      "reportado_por": "Juan Pizarro",
+      "hora": "2026-12-01T15:58:27-03:00",
+      "equipo": "Retroexcavadora Caterpillar 426F2",
+      "codigo": "REX-24",
+      "hora_reporte": "2026-12-01T15:58:27-03:00",
+      "detalle": "Equipo con neumático posición 3 pinchado (horómetro 4634, operador Manuel Leon, ubicación Concentradora)",
+      "patente": "TFRV-16",
+      "area": "Concentradora",
+      "usuario": "Juan Pizarro",
+      "estado": "fuera de servicio",
+      "hora_operativo": null,
+      "declarado_por": "",
+      "hora_ultima_respuesta": "2026-12-01T15:58:27-03:00",
+      "respuestas": 0,
+      "consultas": 0,
+      "proyeccion": "",
+      "ultimo_estado": "Equipo con neumático posición 3 pinchado (horómetro 4634, operador Manuel Leon, ubicación Concentradora)"
+    },
+    {
+      "id": "BOT-20261201-031",
+      "reportado_por": "Juan Pizarro",
+      "hora": "2026-12-01T16:12:15-03:00",
+      "equipo": "Excavadora Komatsu Pc-200",
+      "codigo": "EX-06",
+      "hora_reporte": "2026-12-01T16:12:15-03:00",
+      "detalle": "Identificación del equipo: \nCódigo del equipo: ex 06\nUbicación: área 30 \nHorómetro: 8042\nOperador: Nelson Ramirez \nObservación: tapa de registro \nSupervisor a cargo: Juan Pizarro",
+      "patente": "KLDX-22",
+      "area": "",
+      "usuario": "Juan Pizarro",
+      "estado": "fuera de servicio",
+      "hora_operativo": null,
+      "declarado_por": "",
+      "hora_ultima_respuesta": "2026-12-01T16:12:15-03:00",
+      "respuestas": 0,
+      "consultas": 0,
+      "proyeccion": "",
+      "ultimo_estado": "Identificación del equipo: \nCódigo del equipo: ex 06\nUbicación: área 30 \nHorómetro: 8042\nOperador: Nelson Ramirez \nObservación: tapa de registro \nSupervisor a cargo: Juan Pizarro"
     }
   ]
 }
