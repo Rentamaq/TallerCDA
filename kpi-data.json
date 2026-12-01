@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-01T08:25:51-03:00",
+  "actualizado": "2026-12-01T08:30:39-03:00",
   "reportes": [
     {
       "id": "BOT-20261125-002",
@@ -362,7 +362,7 @@
     },
     {
       "id": "BOT-20261201-019",
-      "reportado_por": "Sin registro",
+      "reportado_por": "Javier Moroso",
       "hora": "2026-12-01T08:13:34-03:00",
       "equipo": "Excavadora Volvo EC210DL",
       "codigo": "EX-14",
@@ -370,7 +370,7 @@
       "detalle": "Filtración / fuga de aceite de motor",
       "patente": "LJWG-79",
       "area": "tk 42",
-      "usuario": "Sin registro",
+      "usuario": "Javier Moroso",
       "estado": "fuera de servicio",
       "hora_operativo": null,
       "declarado_por": "",
