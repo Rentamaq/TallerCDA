@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-30T16:55:39-03:00",
+  "actualizado": "2026-12-01T08:25:51-03:00",
   "reportes": [
     {
       "id": "BOT-20261125-002",
@@ -359,6 +359,26 @@
       "consultas": 1,
       "proyeccion": "1 día para su reparación (hasta martes 1 dic 16:39 Chile); se gestionará solicitud de repuesto (Rodrigo Meza, 30 nov 16:39 Chile)",
       "ultimo_estado": "Se gestionará solicitud de repuesto"
+    },
+    {
+      "id": "BOT-20261201-019",
+      "reportado_por": "Sin registro",
+      "hora": "2026-12-01T08:13:34-03:00",
+      "equipo": "Excavadora Volvo EC210DL",
+      "codigo": "EX-14",
+      "hora_reporte": "2026-12-01T08:13:34-03:00",
+      "detalle": "Filtración / fuga de aceite de motor",
+      "patente": "LJWG-79",
+      "area": "tk 42",
+      "usuario": "Sin registro",
+      "estado": "fuera de servicio",
+      "hora_operativo": null,
+      "declarado_por": "",
+      "hora_ultima_respuesta": "2026-12-01T08:17:21-03:00",
+      "respuestas": 0,
+      "consultas": 0,
+      "proyeccion": "",
+      "ultimo_estado": "Reportado en Taller: fuga de aceite de motor, horómetro 9764, operador Felipe Cortes, sector TK 42"
     }
   ]
 }
