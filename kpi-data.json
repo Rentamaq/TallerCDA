@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-01T11:12:39-03:00",
+  "actualizado": "2026-12-01T11:50:15-03:00",
   "reportes": [
     {
       "id": "BOT-20261125-002",
@@ -460,9 +460,29 @@
       "declarado_por": "",
       "hora_ultima_respuesta": "2026-12-01T10:43:27-03:00",
       "respuestas": 0,
-      "consultas": 0,
+      "consultas": 1,
       "proyeccion": "",
       "ultimo_estado": "Código del equipo: excavadora Exa-04\nUbicación: área 30\nHorómetro: 9104\nOperador: Cristofer\nObservación: Equipo con parabrisas trizado esto ya fue informado hace 6 días atras\nSupervisor a cargo: Juan Pizarro"
+    },
+    {
+      "id": "BOT-20261201-026",
+      "reportado_por": "Juan Pizarro",
+      "hora": "2026-12-01T11:16:35-03:00",
+      "equipo": "Minicargador",
+      "codigo": "MCA-01",
+      "hora_reporte": "2026-12-01T11:16:35-03:00",
+      "detalle": "Identificación del equipo: mini cargador\nCódigo del equipo: MCA-01\nUbicación: Planta concentrado\nHorómetro: 4887\nOperador: Manuel León\nObservación: desgaste avanzado de las 4 posiciones de neumáticos se encuentra con cortes y desgaste\nSupervisor a cargo: Juan Pizarro",
+      "patente": "-",
+      "area": "Planta concentradora",
+      "usuario": "Juan Pizarro",
+      "estado": "fuera de servicio",
+      "hora_operativo": null,
+      "declarado_por": "",
+      "hora_ultima_respuesta": "2026-12-01T11:16:35-03:00",
+      "respuestas": 0,
+      "consultas": 0,
+      "proyeccion": "",
+      "ultimo_estado": "Identificación del equipo: mini cargador\nCódigo del equipo: MCA-01\nUbicación: Planta concentrado\nHorómetro: 4887\nOperador: Manuel León\nObservación: desgaste avanzado de las 4 posiciones de neumáticos se encuentra con cortes y desgaste\nSupervisor a cargo: Juan Pizarro"
     }
   ]
 }
