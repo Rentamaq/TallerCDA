@@ -379,6 +379,26 @@
       "consultas": 0,
       "proyeccion": "",
       "ultimo_estado": "Reportado en Taller: fuga de aceite de motor, horómetro 9764, operador Felipe Cortes, sector TK 42"
+    },
+    {
+      "id": "BOT-20261201-020",
+      "reportado_por": "Johan Contreras",
+      "hora": "2026-12-01T08:36:14-03:00",
+      "equipo": "Camioneta Chevrolet Colorado DCAB 4X4 2.8",
+      "codigo": "CMT-65",
+      "hora_reporte": "2026-12-01T08:36:14-03:00",
+      "detalle": "Ya con su mantención pasada y no cuenta con alarma de retroceso",
+      "patente": "PSCZ-15",
+      "area": "",
+      "usuario": "Johan Contreras",
+      "estado": "fuera de servicio",
+      "hora_operativo": null,
+      "declarado_por": "",
+      "hora_ultima_respuesta": "2026-12-01T08:40:16-03:00",
+      "respuestas": 0,
+      "consultas": 0,
+      "proyeccion": "",
+      "ultimo_estado": "Reportado en Taller (imagen): mantención pasada, no cuenta con alarma de retroceso. Rene pidió seguimiento. Formato pendiente."
     }
   ]
 }
