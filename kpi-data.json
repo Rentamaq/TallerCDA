@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-01T13:14:41-03:00",
+  "actualizado": "2026-12-01T13:30:11-03:00",
   "reportes": [
     {
       "id": "BOT-20261125-002",
@@ -398,7 +398,7 @@
       "declarado_por": "",
       "hora_ultima_respuesta": "2026-12-01T08:50:48-03:00",
       "respuestas": 0,
-      "consultas": 3,
+      "consultas": 4,
       "proyeccion": "",
       "ultimo_estado": "Formato completo recibido 08:50 Chile; Johan dejará la camioneta en taller cuando le avisen"
     },
@@ -420,7 +420,7 @@
       "declarado_por": "",
       "hora_ultima_respuesta": "2026-12-01T09:25:16-03:00",
       "respuestas": 0,
-      "consultas": 3,
+      "consultas": 4,
       "proyeccion": "",
       "ultimo_estado": "Reportado en Taller con formato completo (Juan Pizarro 09:25 Chile)"
     },
@@ -480,7 +480,7 @@
       "declarado_por": "",
       "hora_ultima_respuesta": "2026-12-01T12:46:49-03:00",
       "respuestas": 0,
-      "consultas": 2,
+      "consultas": 3,
       "proyeccion": "",
       "ultimo_estado": "MCA-01 debe ser trasladado a taller"
     },
@@ -518,10 +518,11 @@
       "estado": "fuera de servicio",
       "hora_operativo": null,
       "declarado_por": "",
-      "respuestas": 0,
+      "hora_ultima_respuesta": "2026-12-01T13:15:22-03:00",
+      "respuestas": 1,
       "consultas": 0,
-      "proyeccion": "",
-      "ultimo_estado": "Equipo pasado en kilometrajes para su mantención, en 1548 kilometros"
+      "proyeccion": "1 día (hasta 2 dic 13:15)",
+      "ultimo_estado": "1 día para su atención (Rodrigo Meza 13:15)"
     }
   ]
 }
