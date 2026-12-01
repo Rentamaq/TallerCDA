@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-01T12:48:02-03:00",
+  "actualizado": "2026-12-01T12:57:25-03:00",
   "reportes": [
     {
       "id": "BOT-20261125-002",
@@ -257,7 +257,7 @@
       "declarado_por": "",
       "hora_ultima_respuesta": "2026-11-30T11:08:43-03:00",
       "respuestas": 4,
-      "consultas": 0,
+      "consultas": 1,
       "proyeccion": "martes, 1 dic, 12:00 p. m.",
       "ultimo_estado": "@133711005753549  respecto a exa-30, se revisó y se detectó la fuga. Ahora estamos en gestión de la fabricación de ellos. Porfavor ver el tema de gyg para retirar pernos de zapata y así avanzar también con el tema de reemplazo de pernos."
     },
@@ -478,11 +478,11 @@
       "estado": "fuera de servicio",
       "hora_operativo": null,
       "declarado_por": "",
-      "hora_ultima_respuesta": "2026-12-01T11:16:35-03:00",
+      "hora_ultima_respuesta": "2026-12-01T12:46:49-03:00",
       "respuestas": 0,
       "consultas": 1,
       "proyeccion": "",
-      "ultimo_estado": "Identificación del equipo: mini cargador\nCódigo del equipo: MCA-01\nUbicación: Planta concentrado\nHorómetro: 4887\nOperador: Manuel León\nObservación: desgaste avanzado de las 4 posiciones de neumáticos se encuentra con cortes y desgaste\nSupervisor a cargo: Juan Pizarro"
+      "ultimo_estado": "MCA-01 debe ser trasladado a taller"
     },
     {
       "id": "BOT-20261201-027",
