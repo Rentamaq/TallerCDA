@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-01T11:03:37-03:00",
+  "actualizado": "2026-12-01T11:12:39-03:00",
   "reportes": [
     {
       "id": "BOT-20261125-002",
@@ -426,7 +426,7 @@
     },
     {
       "id": "BOT-20261201-024",
-      "reportado_por": "Sin registro",
+      "reportado_por": "Supervisor de mina",
       "hora": "2026-12-01T09:54:04-03:00",
       "equipo": "Excavadora Caterpillar 350",
       "codigo": "EX-32",
@@ -434,7 +434,7 @@
       "detalle": "Hola buen \nEquipo: Ex32 \nUbicación: fase 6\nOperador: Victor Perez \nDetalle: se solicita recarga de adblue",
       "patente": "VFLZ-94",
       "area": "",
-      "usuario": "Sin registro",
+      "usuario": "Supervisor de mina",
       "estado": "fuera de servicio",
       "hora_operativo": null,
       "declarado_por": "",
