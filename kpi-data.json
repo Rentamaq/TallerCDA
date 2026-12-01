@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-01T16:22:59-03:00",
+  "actualizado": "2026-12-01T17:00:29-03:00",
   "reportes": [
     {
       "id": "BOT-20261125-002",
@@ -257,7 +257,7 @@
       "declarado_por": "",
       "hora_ultima_respuesta": "2026-12-01T13:10:33-03:00",
       "respuestas": 5,
-      "consultas": 3,
+      "consultas": 5,
       "proyeccion": "3 horas (hasta 16:10)",
       "ultimo_estado": "3 horas para terminar su reparación (Rodrigo Meza 13:10)"
     },
@@ -317,7 +317,7 @@
       "declarado_por": "",
       "hora_ultima_respuesta": "2026-11-30T13:41:17-03:00",
       "respuestas": 2,
-      "consultas": 4,
+      "consultas": 6,
       "proyeccion": "martes, 1 dic, 3:00 p. m.",
       "ultimo_estado": "3 días para su instalación de martillo hidráulico."
     },
@@ -356,7 +356,7 @@
       "declarado_por": "",
       "hora_ultima_respuesta": "2026-12-01T10:14:46-03:00",
       "respuestas": 2,
-      "consultas": 1,
+      "consultas": 2,
       "proyeccion": "1 día para su reparación (hasta martes 1 dic 16:39 Chile); se gestionará solicitud de repuesto (Rodrigo Meza, 30 nov 16:39 Chile)",
       "ultimo_estado": "Exa-20 se atendió requerimiento por temas de pernos de zapata. Se debe realizar coordinación con GyG para retirar pernos en mal estado (4) y reemplazar por nuevos."
     },
@@ -500,7 +500,7 @@
       "declarado_por": "",
       "hora_ultima_respuesta": "2026-12-01T12:40:10-03:00",
       "respuestas": 1,
-      "consultas": 0,
+      "consultas": 1,
       "proyeccion": "4 horas (hasta 16:40)",
       "ultimo_estado": "4 horas para su revisión (Rodrigo Meza 12:40)"
     },
@@ -538,11 +538,11 @@
       "estado": "fuera de servicio",
       "hora_operativo": null,
       "declarado_por": "",
-      "hora_ultima_respuesta": "2026-12-01T15:57:14-03:00",
+      "hora_ultima_respuesta": "2026-12-01T16:48:32-03:00",
       "respuestas": 0,
-      "consultas": 0,
+      "consultas": 1,
       "proyeccion": "",
-      "ultimo_estado": "Equipo con pasador de balde fuera de posición esto ya fue informado (horómetro 5279, operador Manuel Leon, ubicación Concentradora)"
+      "ultimo_estado": "Rex-18 se realiza chequeo y queda fuera de servicio. Se debe realizar solicitud de golillas de ajuste y seguros para pasador central  de balde ."
     },
     {
       "id": "BOT-20261201-030",
@@ -560,7 +560,7 @@
       "declarado_por": "",
       "hora_ultima_respuesta": "2026-12-01T15:58:27-03:00",
       "respuestas": 0,
-      "consultas": 0,
+      "consultas": 1,
       "proyeccion": "",
       "ultimo_estado": "Equipo con neumático posición 3 pinchado (horómetro 4634, operador Manuel Leon, ubicación Concentradora)"
     },
@@ -583,6 +583,26 @@
       "consultas": 0,
       "proyeccion": "",
       "ultimo_estado": "Identificación del equipo: \nCódigo del equipo: ex 06\nUbicación: área 30 \nHorómetro: 8042\nOperador: Nelson Ramirez \nObservación: tapa de registro \nSupervisor a cargo: Juan Pizarro"
+    },
+    {
+      "id": "BOT-20261201-032",
+      "reportado_por": "Sin registro",
+      "hora": "2026-12-01T16:30:24-03:00",
+      "equipo": "Excavadora Volvo Ec210Dl",
+      "codigo": "EX-14",
+      "hora_reporte": "2026-12-01T16:30:24-03:00",
+      "detalle": "Ex 14 Volvo 220 horometro 9765, operador Felipe cortes muro oriente central presenta saturación del filtro de aire",
+      "patente": "LJWG-79",
+      "area": "",
+      "usuario": "Sin registro",
+      "estado": "fuera de servicio",
+      "hora_operativo": null,
+      "declarado_por": "",
+      "hora_ultima_respuesta": "2026-12-01T16:30:24-03:00",
+      "respuestas": 0,
+      "consultas": 0,
+      "proyeccion": "",
+      "ultimo_estado": "Ex 14 Volvo 220 horometro 9765, operador Felipe cortes muro oriente central presenta saturación del filtro de aire"
     }
   ]
 }
