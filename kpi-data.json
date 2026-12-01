@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-01T12:57:25-03:00",
+  "actualizado": "2026-12-01T13:14:41-03:00",
   "reportes": [
     {
       "id": "BOT-20261125-002",
@@ -255,11 +255,11 @@
       "estado": "fuera de servicio",
       "hora_operativo": null,
       "declarado_por": "",
-      "hora_ultima_respuesta": "2026-11-30T11:08:43-03:00",
-      "respuestas": 4,
-      "consultas": 1,
-      "proyeccion": "martes, 1 dic, 12:00 p. m.",
-      "ultimo_estado": "@133711005753549  respecto a exa-30, se revisó y se detectó la fuga. Ahora estamos en gestión de la fabricación de ellos. Porfavor ver el tema de gyg para retirar pernos de zapata y así avanzar también con el tema de reemplazo de pernos."
+      "hora_ultima_respuesta": "2026-12-01T13:10:33-03:00",
+      "respuestas": 5,
+      "consultas": 2,
+      "proyeccion": "3 horas (hasta 16:10)",
+      "ultimo_estado": "3 horas para terminar su reparación (Rodrigo Meza 13:10)"
     },
     {
       "id": "BOT-20261130-014",
@@ -398,7 +398,7 @@
       "declarado_por": "",
       "hora_ultima_respuesta": "2026-12-01T08:50:48-03:00",
       "respuestas": 0,
-      "consultas": 2,
+      "consultas": 3,
       "proyeccion": "",
       "ultimo_estado": "Formato completo recibido 08:50 Chile; Johan dejará la camioneta en taller cuando le avisen"
     },
@@ -420,7 +420,7 @@
       "declarado_por": "",
       "hora_ultima_respuesta": "2026-12-01T09:25:16-03:00",
       "respuestas": 0,
-      "consultas": 2,
+      "consultas": 3,
       "proyeccion": "",
       "ultimo_estado": "Reportado en Taller con formato completo (Juan Pizarro 09:25 Chile)"
     },
@@ -480,7 +480,7 @@
       "declarado_por": "",
       "hora_ultima_respuesta": "2026-12-01T12:46:49-03:00",
       "respuestas": 0,
-      "consultas": 1,
+      "consultas": 2,
       "proyeccion": "",
       "ultimo_estado": "MCA-01 debe ser trasladado a taller"
     },
