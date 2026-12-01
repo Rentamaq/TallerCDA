@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-01T08:30:39-03:00",
+  "actualizado": "2026-12-01T11:03:37-03:00",
   "reportes": [
     {
       "id": "BOT-20261125-002",
@@ -354,11 +354,11 @@
       "estado": "fuera de servicio",
       "hora_operativo": null,
       "declarado_por": "",
-      "hora_ultima_respuesta": "2026-11-30T16:39:46-03:00",
+      "hora_ultima_respuesta": "2026-12-01T10:14:46-03:00",
       "respuestas": 2,
       "consultas": 1,
       "proyeccion": "1 día para su reparación (hasta martes 1 dic 16:39 Chile); se gestionará solicitud de repuesto (Rodrigo Meza, 30 nov 16:39 Chile)",
-      "ultimo_estado": "Se gestionará solicitud de repuesto"
+      "ultimo_estado": "Exa-20 se atendió requerimiento por temas de pernos de zapata. Se debe realizar coordinación con GyG para retirar pernos en mal estado (4) y reemplazar por nuevos."
     },
     {
       "id": "BOT-20261201-019",
@@ -374,11 +374,11 @@
       "estado": "fuera de servicio",
       "hora_operativo": null,
       "declarado_por": "",
-      "hora_ultima_respuesta": "2026-12-01T08:26:46-03:00",
+      "hora_ultima_respuesta": "2026-12-01T10:43:20-03:00",
       "respuestas": 1,
       "consultas": 0,
-      "proyeccion": "3 horas",
-      "ultimo_estado": "Será atendido en 3 horas (Rodrigo Meza 08:26 Chile)"
+      "proyeccion": "Ex-14 se realizó chequeo por fuga. Paso a seguir buscar stock de repuestos en taller. 5 horas para su atención nuevamente (Rodrigo Meza, 01 Dec 10:43 Chile)",
+      "ultimo_estado": "Ex-14 se realizó chequeo por fuga. Paso a seguir buscar stock de repuestos en taller. 5 horas para su atención nuevamente (Rodrigo Meza, 01 Dec 10:43 Chile)"
     },
     {
       "id": "BOT-20261201-020",
@@ -423,6 +423,46 @@
       "consultas": 0,
       "proyeccion": "",
       "ultimo_estado": "Reportado en Taller con formato completo (Juan Pizarro 09:25 Chile)"
+    },
+    {
+      "id": "BOT-20261201-024",
+      "reportado_por": "Sin registro",
+      "hora": "2026-12-01T09:54:04-03:00",
+      "equipo": "Excavadora Caterpillar 350",
+      "codigo": "EX-32",
+      "hora_reporte": "2026-12-01T09:54:04-03:00",
+      "detalle": "Hola buen \nEquipo: Ex32 \nUbicación: fase 6\nOperador: Victor Perez \nDetalle: se solicita recarga de adblue",
+      "patente": "VFLZ-94",
+      "area": "",
+      "usuario": "Sin registro",
+      "estado": "fuera de servicio",
+      "hora_operativo": null,
+      "declarado_por": "",
+      "hora_ultima_respuesta": "2026-12-01T09:54:04-03:00",
+      "respuestas": 0,
+      "consultas": 0,
+      "proyeccion": "",
+      "ultimo_estado": "Hola buen \nEquipo: Ex32 \nUbicación: fase 6\nOperador: Victor Perez \nDetalle: se solicita recarga de adblue"
+    },
+    {
+      "id": "BOT-20261201-025",
+      "reportado_por": "Juan Pizarro",
+      "hora": "2026-12-01T10:43:27-03:00",
+      "equipo": "Excavadora New Holland Ex-215",
+      "codigo": "EXA-04",
+      "hora_reporte": "2026-12-01T10:43:27-03:00",
+      "detalle": "Código del equipo: excavadora Exa-04\nUbicación: área 30\nHorómetro: 9104\nOperador: Cristofer\nObservación: Equipo con parabrisas trizado esto ya fue informado hace 6 días atras\nSupervisor a cargo: Juan Pizarro",
+      "patente": "-",
+      "area": "área 30",
+      "usuario": "Juan Pizarro",
+      "estado": "fuera de servicio",
+      "hora_operativo": null,
+      "declarado_por": "",
+      "hora_ultima_respuesta": "2026-12-01T10:43:27-03:00",
+      "respuestas": 0,
+      "consultas": 0,
+      "proyeccion": "",
+      "ultimo_estado": "Código del equipo: excavadora Exa-04\nUbicación: área 30\nHorómetro: 9104\nOperador: Cristofer\nObservación: Equipo con parabrisas trizado esto ya fue informado hace 6 días atras\nSupervisor a cargo: Juan Pizarro"
     }
   ]
 }
