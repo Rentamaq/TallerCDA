@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-01T12:12:34-03:00",
+  "actualizado": "2026-12-01T12:35:47-03:00",
   "reportes": [
     {
       "id": "BOT-20261125-002",
@@ -483,6 +483,26 @@
       "consultas": 0,
       "proyeccion": "",
       "ultimo_estado": "Identificación del equipo: mini cargador\nCódigo del equipo: MCA-01\nUbicación: Planta concentrado\nHorómetro: 4887\nOperador: Manuel León\nObservación: desgaste avanzado de las 4 posiciones de neumáticos se encuentra con cortes y desgaste\nSupervisor a cargo: Juan Pizarro"
+    },
+    {
+      "id": "BOT-20261201-027",
+      "reportado_por": "Javier Moroso",
+      "hora": "2026-12-01T12:28:22-03:00",
+      "equipo": "Excavadora JOHN DEERE 210G",
+      "codigo": "EXA-35",
+      "hora_reporte": "2026-12-01T12:28:22-03:00",
+      "detalle": "Exa 35 Jhon Deere 210 , operador Cristian Castro, horometro 4550 baliza mala muro norte",
+      "patente": "SCBB-71",
+      "area": "Muro norte",
+      "usuario": "Javier Moroso",
+      "estado": "fuera de servicio",
+      "hora_operativo": null,
+      "declarado_por": "",
+      "hora_ultima_respuesta": "2026-12-01T12:28:22-03:00",
+      "respuestas": 0,
+      "consultas": 0,
+      "proyeccion": "",
+      "ultimo_estado": "Baliza mala (muro norte)"
     }
   ]
 }
