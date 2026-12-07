@@ -33,7 +33,8 @@ La página es estática (GitHub Pages): no recibe datos por la URL. El bot debe 
 | `codigo` | Código interno (ej. «EX-06»; la página lo normaliza a mayúsculas con guion) | Sí |
 | `hora_reporte` | Hora en que se recibió el reporte | Sí |
 | `detalle` | Detalle de la falla | Sí |
-| `estado` | `"fuera de servicio"` (con falla / F/S) o `"operativo"` (declarado operativo por mantención). Los operativos aparecen en la pestaña «Equipos operativos». (El panel también acepta el valor antiguo `"en taller"`.) | Recomendado |
+| `estado` | `"fuera de servicio"` (con falla / F/S), `"operativo"` (declarado operativo por mantención) o `"desmovilizado"` (salió del contrato; sigue en el historial y no cuenta como fuera de servicio vigente ni en «Equipos operativos»). Los operativos aparecen en la pestaña «Equipos operativos». (El panel también acepta el valor antiguo `"en taller"`.) | Recomendado |
+| `fecha_desmovilizacion` | Fecha calendario `AAAA-MM-DD` (hora de Chile) en que el equipo se desmovilizó. Solo si `estado` es `"desmovilizado"`. | Si está desmovilizado |
 | `area` | Dónde se encuentra el equipo (columna «Ubicación»): el área de trabajo del reporte, o `"Taller"` si un mensaje dijo que se traslada o está en taller | Recomendado |
 | `hora_operativo` | Hora en que mantención lo declaró operativo (si `estado` es `"operativo"`) | Si está operativo |
 | `declarado_por` | Quién lo declaró operativo (nombre, sin teléfono completo) | Opcional |

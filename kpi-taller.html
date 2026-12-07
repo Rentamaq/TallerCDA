@@ -54,6 +54,7 @@
   .badge.fs{color:#b3201f;background:#fdeceb;border-color:#f6c3c2}
   .badge.rev{color:#8a5d00;background:#fff4dc;border-color:#f3d796}
   .badge.op{color:#065f06;background:#e6f4e6;border-color:#b7dcb7}
+  .badge.dm{color:#3a3a3a;background:#eee;border-color:#c8c8c8}
   .badge.man{color:#2a5aa0;background:#e9f1fc;border-color:#c3d8f5}
   .hrs{font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
   .hrs.h1{color:#8a5d00}.hrs.h2{color:#c2410c}.hrs.h3{color:#b3201f}
@@ -209,7 +210,7 @@
         </table>
       </div>
       <div class="note-src">«Hora» es cuando ocurrió o se detectó la falla; «Hora de reporte» es cuando se informó. Si el bot solo envía una, se muestra en ambas.
-        «Ubicación» es el área de trabajo informada en el reporte (dónde se encuentra el equipo). «Días con falla» cuenta desde el reporte hasta ahora (equipos fuera de servicio) o hasta que salió operativo. «Sin respuesta» indica que mantención aún no ha respondido sobre el estado del equipo.</div>
+        «Ubicación» es el área de trabajo informada en el reporte (dónde se encuentra el equipo). «Días con falla» cuenta desde el reporte hasta ahora (equipos fuera de servicio), hasta que salió operativo, o hasta la fecha de desmovilización. Un equipo desmovilizado sigue en este historial y no cuenta como fuera de servicio vigente. «Sin respuesta» indica que mantención aún no ha respondido sobre el estado del equipo.</div>
     </div>
   </section>
 
@@ -264,19 +265,29 @@ function parseFecha(v, ref){
   if(m){ const b=ref?new Date(ref):new Date(); b.setHours(+m[1], +m[2], 0, 0); return b; }
   const d=new Date(v); return isNaN(d)?null:d;
 }
+function parseDia(v){
+  if(!v) return null;
+  const m=String(v).trim().match(/^(\d{4})-(\d{2})-(\d{2})/);
+  if(m) return new Date(+m[1], +m[2]-1, +m[3], 23, 59, 59);
+  return parseFecha(v, null);
+}
+function fmtDia(d){ if(!d||isNaN(d)) return "—"; return d.getDate()+"/"+(d.getMonth()+1)+"/"+d.getFullYear(); }
 function norm(r,i){
   const hr = parseFecha(r.hora_reporte||r.fecha_reporte||r.hora, null);
   const h  = parseFecha(r.hora||r.hora_falla||r.hora_reporte, hr);
   const codigo = String(r.codigo||r.codigo_equipo||"").trim().toUpperCase().replace(/\s*-\s*|\s+(?=\d)/g,"-");
-  const op = /operativ|^op$/i.test(String(r.estado||""));
+  const estRaw = String(r.estado||"");
+  const dm = /desmovil/i.test(estRaw);
+  const op = !dm && /operativ|^op$/i.test(estRaw);
   const hop = op ? parseFecha(r.hora_operativo||r.fecha_op, null) : null;
   const ur = parseFecha(r.hora_ultima_respuesta, null);
+  const fdm = dm ? parseDia(r.fecha_desmovilizacion) : null;
   const base = hr||h;
   return { id:r.id||("R"+i), reportado_por:String(r.reportado_por||r.quien_reporto||"Sin nombre").trim(),
     hora:h, hora_reporte:base, equipo:String(r.equipo||r.identificacion||"").trim(), codigo,
     detalle:String(r.detalle||r.detalle_falla||r.observacion||"").trim(),
-    // estado del equipo: "OP" (declarado operativo) o "FS" (con falla / fuera de servicio)
-    estado: op?"OP":"FS", hora_op:hop,
+    // estado del equipo: "OP" (operativo), "DM" (desmovilizado) o "FS" (fuera de servicio)
+    estado: dm?"DM":op?"OP":"FS", hora_op:hop, fecha_dm:fdm,
     // dónde se encuentra el equipo: el "área de trabajo / ubicación" del reporte (no se asume que está en taller)
     ubicacion:String(r.area||r.ubicacion||"").trim(), declarado_por:String(r.declarado_por||"").trim(),
     ultima_resp:ur, ultimo_estado:String(r.ultimo_estado||"").trim(), proyeccion:String(r.proyeccion||"").trim(),
@@ -284,7 +295,7 @@ function norm(r,i){
     horas_op: op&&hop&&base ? Math.max(0,(hop-base)/36e5) : null };
 }
 // Días con la falla: hasta ahora si sigue en taller; hasta que salió operativo si ya salió
-function diasFalla(r, now){ if(!r.hora_reporte) return null; const fin = r.estado==="OP" ? (r.hora_op||now) : now; return Math.max(0,(fin-r.hora_reporte)/864e5); }
+function diasFalla(r, now){ if(!r.hora_reporte) return null; const fin = r.estado==="OP" ? (r.hora_op||now) : r.estado==="DM" ? (r.fecha_dm||now) : now; return Math.max(0,(fin-r.hora_reporte)/864e5); }
 function diasTxt(d){ if(d==null) return "—"; if(d<1) return dur(d*24); const t=d.toFixed(1).replace(".",",").replace(/,0$/,""); return t+(t==="1"?" día":" días"); }
 function diasClase(d){ return d==null?"":d>=7?"h3":d>=3?"h2":d>=1?"h1":""; }
 function enPeriodoT(t, now){
@@ -405,9 +416,14 @@ function render(){
     const d = diasFalla(r, now);
     const est = r.estado==="OP"
       ? `<span class="badge op">Operativo</span><div class="demora">${fmt(r.hora_op)}</div>`
+      : r.estado==="DM"
+      ? `<span class="badge dm">Desmovilizado</span><div class="demora">Desmovilizado el ${fmtDia(r.fecha_dm)}</div>`
       : `<span class="badge fs">Fuera de servicio</span>`;
     let resp;
     if(r.estado==="OP") resp = `<div class="resp">Declarado operativo${r.declarado_por?` por <b>${esc(r.declarado_por)}</b>`:""}</div>`;
+    else if(r.estado==="DM") resp = r.ultima_resp
+      ? `<div class="resp">Última respuesta ${fmt(r.ultima_resp)}`+(r.ultimo_estado?`<div class="ult">«${esc(r.ultimo_estado.length>140?r.ultimo_estado.slice(0,140)+"…":r.ultimo_estado)}»</div>`:"")+(r.proyeccion?`<span class="proy">Proyección: ${esc(r.proyeccion)}</span>`:"")+`</div>`
+      : `<div class="resp muted">Desmovilizado</div>`;
     else if(!r.ultima_resp) resp = `<span class="badge fs">Sin respuesta</span><div class="demora">${diasTxt(d)} sin respuesta de mantención${r.consultas?` · ${r.consultas} consulta${r.consultas>1?"s":""} del bot`:""}</div>`;
     else { const hace=(now-r.ultima_resp)/864e5;
       resp = `<div class="resp">Última respuesta ${fmt(r.ultima_resp)} <span class="muted">(hace ${diasTxt(hace)})</span>`+
@@ -420,7 +436,7 @@ function render(){
       <td style="white-space:nowrap">${fmt(r.hora_reporte)}${dem>0.01?`<div class="demora">${dur(dem)} después</div>`:""}</td>
       <td>${est}</td>
       <td>${esc(r.ubicacion||"—")}</td>
-      <td><span class="hrs ${r.estado==="OP"?"":diasClase(d)}">${diasTxt(d)}</span>${r.estado==="OP"?`<div class="demora">hasta quedar operativo</div>`:""}</td>
+      <td><span class="hrs ${r.estado==="FS"?diasClase(d):""}">${diasTxt(d)}</span>${r.estado==="OP"?`<div class="demora">hasta quedar operativo</div>`:r.estado==="DM"?`<div class="demora">hasta desmovilizar</div>`:""}</td>
       <td>${resp}</td>
       <td class="det">${esc(r.detalle||"—")}</td></tr>`; }).join("")
     : `<tr><td colspan="10" class="empty-state">${all.length?"Sin reportes para este filtro.":"Aún no hay reportes. El bot los irá cargando aquí."}</td></tr>`;
@@ -452,7 +468,9 @@ function render(){
   const tOp=ops.filter(r=>r.horas_op!=null).map(r=>r.horas_op);
   const promOp=tOp.length?tOp.reduce((a,b)=>a+b,0)/tOp.length:null;
   const fueraServ=all.filter(r=>r.estado==="FS");
+  const desmov=all.filter(r=>r.estado==="DM");
   const sinResp=fueraServ.filter(r=>!r.ultima_resp).length;
+  const desmovFoot=desmov.length?desmov.map(r=>esc(r.codigo)+(r.fecha_dm?" "+fmtDia(r.fecha_dm):"")).join(" · "):"ninguno";
   const k=`
     <div class="kpi"><div class="lab">Reportes de fallas</div><div class="val">${rs.length}</div><div class="foot">${per}</div></div>
     <div class="kpi"><div class="lab">Reportes de hoy</div><div class="val">${hoy}</div><div class="foot">${now.toLocaleDateString("es-CL",{weekday:"long",day:"numeric",month:"long"})}</div></div>
@@ -460,6 +478,7 @@ function render(){
     <div class="kpi"><div class="lab">Equipo con más fallas</div><div class="val">${top?esc(top[0]):"—"}</div><div class="foot">${top?top[1]+" reporte"+(top[1]>1?"s":""):"sin datos"}</div></div>
     <div class="kpi"><div class="lab">Demora promedio en reportar</div><div class="val">${prom!=null?dur(prom):"—"}</div><div class="foot">entre la hora de la falla y el reporte</div></div>
     <div class="kpi"><div class="lab"><span class="dot" style="background:var(--fs)"></span>Fuera de servicio ahora</div><div class="val">${fueraServ.length}</div><div class="foot">${sinResp} sin respuesta de mantención</div></div>
+    <div class="kpi"><div class="lab"><span class="dot" style="background:#636363"></span>Desmovilizados</div><div class="val">${desmov.length}</div><div class="foot">${desmovFoot}</div></div>
     <div class="kpi"><div class="lab"><span class="dot" style="background:var(--op)"></span>Promedio en salir operativo</div><div class="val">${promOp!=null?dur(promOp):"—"}</div><div class="foot">${tOp.length?tOp.length+" equipo"+(tOp.length>1?"s":"")+" operativo"+(tOp.length>1?"s":"")+" · "+per:"aún sin equipos operativos"}</div></div>`;
   document.getElementById("kpis").innerHTML=k; document.getElementById("kpis1").innerHTML=k;
 
@@ -501,8 +520,8 @@ document.getElementById("fq2").oninput=render;
 document.querySelectorAll("th.sortable").forEach(th=>th.addEventListener("click",()=>{ if(SORT.k===th.dataset.k) SORT.d=-SORT.d; else { SORT.k=th.dataset.k; SORT.d=/hora|dias|ultima/.test(SORT.k)?-1:1; } render(); }));
 document.querySelectorAll("th.sortable2").forEach(th=>th.addEventListener("click",()=>{ if(SORT2.k===th.dataset.k) SORT2.d=-SORT2.d; else { SORT2.k=th.dataset.k; SORT2.d=/hora|horas/.test(SORT2.k)?-1:1; } render(); }));
 function exportCSV(){
-  const cols=["reportado_por","hora","equipo","codigo","hora_reporte","estado","ubicacion","hora_op","declarado_por","horas_op","ultima_resp","detalle"];
-  const rows=(DATA.reportes||[]).map(norm).map(r=>cols.map(c=>{ let v=r[c] instanceof Date? r[c].toLocaleString("es-CL") : (r[c]??""); if(c==="estado") v=v==="OP"?"Operativo":"Fuera de servicio"; if(c==="horas_op"&&v!=="") v=String((+v).toFixed(1)).replace(".",","); return '"'+String(v).replace(/"/g,'""')+'"'; }).join(";"));
+  const cols=["reportado_por","hora","equipo","codigo","hora_reporte","estado","fecha_desmovilizacion","ubicacion","hora_op","declarado_por","horas_op","ultima_resp","detalle"];
+  const rows=(DATA.reportes||[]).map(norm).map(r=>cols.map(c=>{ let v=c==="fecha_desmovilizacion"?(r.fecha_dm?fmtDia(r.fecha_dm):""):r[c] instanceof Date? r[c].toLocaleString("es-CL") : (r[c]??""); if(c==="estado") v=v==="OP"?"Operativo":v==="DM"?"Desmovilizado":"Fuera de servicio"; if(c==="horas_op"&&v!=="") v=String((+v).toFixed(1)).replace(".",","); return '"'+String(v).replace(/"/g,'""')+'"'; }).join(";"));
   const a=document.createElement("a"); a.href=URL.createObjectURL(new Blob(["\ufeff"+cols.join(";")+"\n"+rows.join("\n")],{type:"text/csv"})); a.download="kpi_taller.csv"; document.body.appendChild(a); a.click(); a.remove();
 }
 const tip=document.getElementById("tip");
