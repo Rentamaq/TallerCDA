@@ -74,6 +74,8 @@
   form.grid textarea{min-height:56px;resize:vertical}
   .hint{font-size:12px;color:var(--ink-3);margin-top:8px}
   .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-bottom:18px}
+  .turno-meta{margin:-4px 0 12px;font-size:13px;color:var(--ink-2)}
+  .turno-meta b{color:var(--ink)}
   .kpi{border-top:3px solid var(--brand-gray)!important;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px}
   .kpi .lab{font-size:12px;color:var(--ink-2);display:flex;align-items:center;gap:6px}
   .kpi .val{font-size:30px;font-weight:700;margin-top:4px;font-variant-numeric:tabular-nums}
@@ -240,6 +242,11 @@
 
   <!-- ================= PESTAÑA 2: DASHBOARD ================= -->
   <section class="tab" id="t3">
+    <div class="card" id="turnoCard">
+      <h2>Turno actual</h2>
+      <div class="turno-meta" id="turnoMeta">—</div>
+      <div class="kpis" id="turnoKpis"></div>
+    </div>
     <div class="kpis" id="kpis"></div>
     <div class="pies" id="pies"></div>
   </section>
@@ -399,6 +406,77 @@ const SISTEMAS = [
 
 function sistema(txt){ const hit=SISTEMAS.filter(([,re])=>re.test(txt)).map(([n])=>n); return hit.length?hit:["Otros / sin clasificar"]; }
 
+function chileYMD(date){
+  const parts=new Intl.DateTimeFormat("en-CA",{timeZone:"America/Santiago",year:"numeric",month:"2-digit",day:"2-digit"}).formatToParts(date);
+  const g=t=>+parts.find(p=>p.type===t).value;
+  return {y:g("year"),m:g("month"),d:g("day")};
+}
+function ymdNum(y,m,d){ return Math.floor(Date.UTC(y,m-1,d)/86400000); }
+function desdeNum(n){ const dt=new Date(n*86400000); return {y:dt.getUTCFullYear(),m:dt.getUTCMonth()+1,d:dt.getUTCDate()}; }
+function pad2(n){ return String(n).padStart(2,"0"); }
+function fechaCorta(y,m,d){ return pad2(d)+"-"+pad2(m)+"-"+y; }
+// Jornada 7x7, miércoles 00:00 a martes 23:59 (Chile). El 02-12-2026 empieza el Turno B.
+function turnoDe(corte){
+  const {y,m,d}=chileYMD(corte);
+  const anchor=ymdNum(2026,12,2);
+  const idx=Math.floor((ymdNum(y,m,d)-anchor)/7);
+  const b=((idx%2)+2)%2===0;
+  const ini=desdeNum(anchor+idx*7), fin=desdeNum(anchor+idx*7+6);
+  const p=n=>pad2(n);
+  const iso=o=>`${o.y}-${p(o.m)}-${p(o.d)}`;
+  return {
+    nombre: b?"Turno B":"Turno A",
+    lider: b?"Juan Olivares":"Rodrigo Meza",
+    texto: `miércoles ${fechaCorta(ini.y,ini.m,ini.d)} al martes ${fechaCorta(fin.y,fin.m,fin.d)}`,
+    inicio: new Date(iso(ini)+"T00:00:00-03:00"),
+    fin: new Date(iso(fin)+"T23:59:59.999-03:00")
+  };
+}
+function enRango(t, a, b){ return t && t>=a && t<=b; }
+function ultimoAntes(rs, at){
+  let best=null, bt=-1;
+  rs.forEach(r=>{ const t=r.hora_reporte||r.hora; if(!t||t>=at) return; const n=t.getTime(); if(n>=bt){ bt=n; best=r; } });
+  return best;
+}
+function estadoEn(r, at){
+  if(!r) return null;
+  const tRep=r.hora_reporte||r.hora;
+  if(!tRep||tRep>=at) return null;
+  if(r.estado==="DM" && r.fecha_dm && r.fecha_dm<at) return "DM";
+  if(r.estado==="OP" && r.hora_op && r.hora_op<at) return "OP";
+  return "FS";
+}
+function pintarTurno(all){
+  const meta=document.getElementById("turnoMeta"), box=document.getElementById("turnoKpis");
+  if(!meta||!box) return;
+  const corte=DATA.actualizado?new Date(DATA.actualizado):null;
+  if(!corte||isNaN(corte)){
+    meta.textContent="Sin fecha de corte en los datos";
+    box.innerHTML=`<div class="kpi"><div class="lab">Reportados en el turno</div><div class="val">0</div><div class="foot">equipos distintos con falla en el turno</div></div>
+      <div class="kpi"><div class="lab"><span class="dot" style="background:var(--op)"></span>Operativos en el turno</div><div class="val">0</div><div class="foot">cierres operativos en el turno</div></div>
+      <div class="kpi"><div class="lab"><span class="dot" style="background:var(--fs)"></span>Pendientes del turno anterior</div><div class="val">0</div><div class="foot">abiertos desde antes del turno</div></div>`;
+    return;
+  }
+  const turno=turnoDe(corte);
+  meta.innerHTML=`<b>${esc(turno.nombre)}</b> · ${esc(turno.lider)}<br>${esc(turno.texto)}`;
+  const por=new Map();
+  all.filter(r=>r.codigo).forEach(r=>{ const a=por.get(r.codigo)||[]; a.push(r); por.set(r.codigo,a); });
+  const reportados=new Set(), operativos=new Set(), pendientes=new Set();
+  por.forEach((rs,cod)=>{
+    if(rs.some(r=>enRango(r.hora_reporte||r.hora, turno.inicio, turno.fin))) reportados.add(cod);
+    if(rs.some(r=>r.estado==="OP" && enRango(r.hora_op, turno.inicio, turno.fin))) operativos.add(cod);
+    const prev=ultimoAntes(rs, turno.inicio);
+    if(estadoEn(prev, turno.inicio)!=="FS") return;
+    let ult=null, ut=-1;
+    rs.forEach(r=>{ const t=(r.hora_reporte||r.hora); const n=t?t.getTime():-1; if(n>=ut){ ut=n; ult=r; } });
+    if(!ult||ult.estado!=="FS") return;
+    const reemplazado=rs.some(r=>r.estado==="OP" && r.hora_op && r.hora_op>=turno.inicio && rs.some(x=>x!==r && x.estado==="FS" && (x.hora_reporte||x.hora) && (x.hora_reporte||x.hora)>=r.hora_op));
+    if(!reemplazado) pendientes.add(cod);
+  });
+  box.innerHTML=`<div class="kpi"><div class="lab">Reportados en el turno</div><div class="val">${reportados.size}</div><div class="foot">equipos distintos con falla en el turno</div></div>
+    <div class="kpi"><div class="lab"><span class="dot" style="background:var(--op)"></span>Operativos en el turno</div><div class="val">${operativos.size}</div><div class="foot">cierres operativos en el turno</div></div>
+    <div class="kpi"><div class="lab"><span class="dot" style="background:var(--fs)"></span>Pendientes del turno anterior</div><div class="val">${pendientes.size}</div><div class="foot">abiertos desde antes del turno</div></div>`;
+}
 function render(){
   const now=new Date();
   const all=(DATA.reportes||[]).map(norm);
@@ -489,6 +567,7 @@ function render(){
     <div class="kpi"><div class="lab"><span class="dot" style="background:#636363"></span>Desmovilizados</div><div class="val">${desmov.length}</div><div class="foot">${desmovFoot}</div></div>
     <div class="kpi"><div class="lab"><span class="dot" style="background:var(--op)"></span>Promedio en salir operativo</div><div class="val">${promOp!=null?dur(promOp):"—"}</div><div class="foot">${tOp.length?tOp.length+" equipo"+(tOp.length>1?"s":"")+" operativo"+(tOp.length>1?"s":"")+" · "+per:"aún sin equipos operativos"}</div></div>`;
   document.getElementById("kpis").innerHTML=k; document.getElementById("kpis1").innerHTML=k;
+  pintarTurno(all);
 
   // Tortas 3D
   const sis=new Map(); rs.forEach(r=>sistema(r.detalle).forEach(n=>sis.set(n,(sis.get(n)||0)+1)));
