@@ -462,8 +462,16 @@ function render(){
   const hoy=all.filter(r=>r.hora_reporte && r.hora_reporte.toDateString()===now.toDateString()).length;
   const eqs=count(rs,"codigo").filter(e=>e[0]);
   const dems=rs.filter(r=>r.hora&&r.hora_reporte&&r.hora_reporte>r.hora).map(r=>(r.hora_reporte-r.hora)/36e5);
-  const prom=dems.length?dems.reduce((a,b)=>a+b,0)/dems.length:null;
   const top=eqs[0];
+  // Sin lista de flota: equipos cuyo reporte más reciente está operativo (no desmovilizados ni con una falla reabierta).
+  const ultimoPorCodigo=new Map();
+  all.filter(r=>r.codigo).forEach(r=>{
+    const prev=ultimoPorCodigo.get(r.codigo);
+    const t=(r.hora_reporte||r.hora)?.getTime?.()??-1;
+    const pt=prev?(prev.hora_reporte||prev.hora)?.getTime?.()??-1:-1;
+    if(!prev||t>=pt) ultimoPorCodigo.set(r.codigo,r);
+  });
+  const operativosAhora=[...ultimoPorCodigo.values()].filter(r=>r.estado==="OP").length;
   // Tiempo en salir operativo (equipos declarados operativos en el período)
   const tOp=ops.filter(r=>r.horas_op!=null).map(r=>r.horas_op);
   const promOp=tOp.length?tOp.reduce((a,b)=>a+b,0)/tOp.length:null;
@@ -476,7 +484,7 @@ function render(){
     <div class="kpi"><div class="lab">Reportes de hoy</div><div class="val">${hoy}</div><div class="foot">${now.toLocaleDateString("es-CL",{weekday:"long",day:"numeric",month:"long"})}</div></div>
     <div class="kpi"><div class="lab">Equipos con fallas</div><div class="val">${eqs.length}</div><div class="foot">códigos distintos</div></div>
     <div class="kpi"><div class="lab">Equipo con más fallas</div><div class="val">${top?esc(top[0]):"—"}</div><div class="foot">${top?top[1]+" reporte"+(top[1]>1?"s":""):"sin datos"}</div></div>
-    <div class="kpi"><div class="lab">Demora promedio en reportar</div><div class="val">${prom!=null?dur(prom):"—"}</div><div class="foot">entre la hora de la falla y el reporte</div></div>
+    <div class="kpi"><div class="lab"><span class="dot" style="background:var(--op)"></span>Equipos operativos</div><div class="val">${operativosAhora}</div><div class="foot">último estado: operativo</div></div>
     <div class="kpi"><div class="lab"><span class="dot" style="background:var(--fs)"></span>Fuera de servicio ahora</div><div class="val">${fueraServ.length}</div><div class="foot">${sinResp} sin respuesta de mantención</div></div>
     <div class="kpi"><div class="lab"><span class="dot" style="background:#636363"></span>Desmovilizados</div><div class="val">${desmov.length}</div><div class="foot">${desmovFoot}</div></div>
     <div class="kpi"><div class="lab"><span class="dot" style="background:var(--op)"></span>Promedio en salir operativo</div><div class="val">${promOp!=null?dur(promOp):"—"}</div><div class="foot">${tOp.length?tOp.length+" equipo"+(tOp.length>1?"s":"")+" operativo"+(tOp.length>1?"s":"")+" · "+per:"aún sin equipos operativos"}</div></div>`;
