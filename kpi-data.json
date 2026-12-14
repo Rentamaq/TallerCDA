@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-14T15:33:00-03:00",
+  "actualizado": "2026-12-14T17:19:00-03:00",
   "reportes": [
     {
       "id": "BOT-20261125-002",
@@ -729,7 +729,7 @@
       "declarado_por": "",
       "hora_ultima_respuesta": "2026-12-14T15:25:00-03:00",
       "respuestas": 7,
-      "consultas": 22,
+      "consultas": 23,
       "proyeccion": "4 horas para atender su requerimiento (Rodrigo Meza, 11 dic 10:44).",
       "ultimo_estado": "La camioneta debe ir a taller para reparar el neumático (Rene Luna, 14 dic 15:25). Sigue fuera de servicio."
     },
@@ -1252,7 +1252,7 @@
       "declarado_por": "",
       "hora_ultima_respuesta": "2026-12-14T15:25:00-03:00",
       "respuestas": 1,
-      "consultas": 11,
+      "consultas": 12,
       "proyeccion": "",
       "ultimo_estado": "Para revisión debe bajar a taller y todavía no la bajan; sigue en el mismo estado (Rene Luna, 14 dic 15:25). Fuera de servicio."
     },
@@ -1374,13 +1374,13 @@
       "usuario": "",
       "horometro": "",
       "estado": "operativo",
-      "hora_operativo": "2026-12-12T10:58:10-03:00",
+      "hora_operativo": "2026-12-14T15:40:33-03:00",
       "declarado_por": "Rodrigo Meza",
-      "hora_ultima_respuesta": "2026-12-14T12:52:47-03:00",
-      "respuestas": 4,
+      "hora_ultima_respuesta": "2026-12-14T15:40:33-03:00",
+      "respuestas": 5,
       "consultas": 1,
       "proyeccion": "2 días para su reparación (Rodrigo Meza, 10 dic 13:35).",
-      "ultimo_estado": "Aviso del taller (Rodrigo Meza, 14 dic 12:52): el aljibe tiene desprendimiento significativo de material por usarse con agua de afloramiento y con el sistema de regadío, lo que no es compatible. Sigue operativo."
+      "ultimo_estado": "CA-09 queda operativo en taller tras la limpieza del sistema de regadío y la reparación del sistema de luces; se debe cargar con agua para revisar el funcionamiento de los aspersores (Rodrigo Meza, 14 dic 15:40)."
     },
     {
       "id": "BOT-20261210-070",
@@ -1436,14 +1436,14 @@
       "area": "Cachimba del Churque",
       "usuario": "Angel Barraza",
       "horometro": "",
-      "estado": "fuera de servicio",
-      "hora_operativo": null,
-      "declarado_por": "",
-      "hora_ultima_respuesta": null,
-      "respuestas": 3,
-      "consultas": 8,
+      "estado": "operativo",
+      "hora_operativo": "2026-12-14T16:29:52-03:00",
+      "declarado_por": "Rene Luna",
+      "hora_ultima_respuesta": "2026-12-14T16:29:52-03:00",
+      "respuestas": 4,
+      "consultas": 9,
       "proyeccion": "«Ok gracias, mañana a primera hora retiramos» (Supervisor Concentradora, 11 dic 18:40).",
-      "ultimo_estado": "«Ok gracias, mañana a primera hora retiramos» (Supervisor Concentradora, 11 dic 18:40). Sin aviso de operativo."
+      "ultimo_estado": "Operativa (Rene Luna, 14 dic 16:29)."
     },
     {
       "id": "BOT-20261210-073",
@@ -1503,10 +1503,10 @@
       "hora_operativo": null,
       "declarado_por": "",
       "hora_ultima_respuesta": "2026-12-14T15:25:00-03:00",
-      "respuestas": 3,
+      "respuestas": 5,
       "consultas": 7,
-      "proyeccion": "4 horas para su chequeo (Rodrigo Meza, 11 dic 11:55).",
-      "ultimo_estado": "Debe bajar a taller para reparación; sigue en el mismo estado (Rene Luna, 14 dic 15:25). Fuera de servicio."
+      "proyeccion": "Equipo técnico pasará a revisar, 1 hora para su atención (Rodrigo Meza, 14 dic 15:12).",
+      "ultimo_estado": "Debe bajar a taller para reparación; el equipo técnico pasará a revisar, 1 hora para su atención (Rodrigo Meza, 14 dic 14:30 y 15:12; Rene Luna, 14 dic 15:25). Fuera de servicio."
     },
     {
       "id": "BOT-20261211-077",
@@ -1714,7 +1714,7 @@
       "declarado_por": "",
       "hora_ultima_respuesta": "2026-12-14T15:25:00-03:00",
       "respuestas": 1,
-      "consultas": 2,
+      "consultas": 3,
       "proyeccion": "",
       "ultimo_estado": "Deben bajarla a taller; sigue en la misma condición (Rene Luna, 14 dic 15:25). Fuera de servicio. (Un aviso de «Operativa» del 14 dic 09:30 queda sin efecto.)"
     },
@@ -1814,14 +1814,14 @@
       "area": "Fase 7B",
       "usuario": "Víctor Pérez",
       "horometro": "",
-      "estado": "fuera de servicio",
-      "hora_operativo": null,
-      "declarado_por": "",
-      "hora_ultima_respuesta": null,
-      "respuestas": 0,
-      "consultas": 1,
+      "estado": "operativo",
+      "hora_operativo": "2026-12-14T15:59:50-03:00",
+      "declarado_por": "Rodrigo Meza",
+      "hora_ultima_respuesta": "2026-12-14T15:59:50-03:00",
+      "respuestas": 1,
+      "consultas": 2,
       "proyeccion": "",
-      "ultimo_estado": "Sin respuesta del taller al corte (14 dic 15:33)."
+      "ultimo_estado": "Operativo (Rodrigo Meza, 14 dic 15:59)."
     },
     {
       "id": "BOT-20261214-094",
@@ -1840,7 +1840,7 @@
       "declarado_por": "",
       "hora_ultima_respuesta": null,
       "respuestas": 0,
-      "consultas": 1,
+      "consultas": 2,
       "proyeccion": "",
       "ultimo_estado": "Sin respuesta del taller al corte (14 dic 15:33)."
     },
@@ -1861,7 +1861,7 @@
       "declarado_por": "",
       "hora_ultima_respuesta": null,
       "respuestas": 0,
-      "consultas": 1,
+      "consultas": 2,
       "proyeccion": "",
       "ultimo_estado": "Sin respuesta del taller al corte (14 dic 15:33)."
     },
@@ -1877,14 +1877,14 @@
       "area": "Dewatering (stock O)",
       "usuario": "Osvaldo Morán",
       "horometro": "",
-      "estado": "fuera de servicio",
-      "hora_operativo": null,
-      "declarado_por": "",
-      "hora_ultima_respuesta": null,
-      "respuestas": 0,
+      "estado": "operativo",
+      "hora_operativo": "2026-12-14T16:26:50-03:00",
+      "declarado_por": "Rodrigo Meza",
+      "hora_ultima_respuesta": "2026-12-14T16:26:50-03:00",
+      "respuestas": 1,
       "consultas": 1,
       "proyeccion": "",
-      "ultimo_estado": "Sin respuesta del taller al corte (14 dic 15:33)."
+      "ultimo_estado": "Operativa: se repararon las paradas de emergencia y se coordinará un posible reemplazo del asiento (Rodrigo Meza, 14 dic 16:26)."
     },
     {
       "id": "BOT-20261214-097",
@@ -1903,7 +1903,7 @@
       "declarado_por": "",
       "hora_ultima_respuesta": null,
       "respuestas": 0,
-      "consultas": 0,
+      "consultas": 1,
       "proyeccion": "",
       "ultimo_estado": "Sin respuesta del taller al corte (14 dic 15:33)."
     }
