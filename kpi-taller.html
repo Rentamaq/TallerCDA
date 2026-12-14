@@ -470,7 +470,8 @@ function pintarTurno(all){
     let ult=null, ut=-1;
     rs.forEach(r=>{ const t=(r.hora_reporte||r.hora); const n=t?t.getTime():-1; if(n>=ut){ ut=n; ult=r; } });
     if(!ult||ult.estado!=="FS") return;
-    const reemplazado=rs.some(r=>r.estado==="OP" && r.hora_op && r.hora_op>=turno.inicio && rs.some(x=>x!==r && x.estado==="FS" && (x.hora_reporte||x.hora) && (x.hora_reporte||x.hora)>=r.hora_op));
+    const reemplazado=rs.some(r=>r.estado==="OP" && r.hora_op && r.hora_op>=turno.inicio && rs.some(x=>x!==r && x.estado==="FS" && (x.hora_reporte||x.hora) && (x.hora_reporte||x.hora)>=r.hora_op))
+      || /reemplazad/i.test(ult.ultimo_estado||"");
     if(!reemplazado) pendientes.add(cod);
   });
   box.innerHTML=`<div class="kpi"><div class="lab">Reportados en el turno</div><div class="val">${reportados.size}</div><div class="foot">equipos distintos con falla en el turno</div></div>
