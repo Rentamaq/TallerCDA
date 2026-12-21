@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-21T17:17:00-03:00",
+  "actualizado": "2026-12-21T18:33:52-03:00",
   "reportes": [
     {
       "id": "BOT-20261125-002",
@@ -2221,6 +2221,48 @@
       "ultimo_estado": "Está operativa y con PM ejecutada (Pedro Orrego, 21 dic 12:12).",
       "horometro": "",
       "hora_ultima_respuesta": "2026-12-21T12:12:20-03:00"
+    },
+    {
+      "id": "BOT-20261221-113",
+      "reportado_por": "Sin registro",
+      "hora": "2026-12-21T17:33:17-03:00",
+      "equipo": "Miniexcavadora Caterpillar 303",
+      "codigo": "MEXA-01",
+      "hora_reporte": "2026-12-21T17:33:17-03:00",
+      "detalle": "Aire acondicionado deficiente, no tira.",
+      "patente": "TZCB-95",
+      "area": "Muro Poniente",
+      "usuario": "Operaciones Relaves; Kairat Saez",
+      "estado": "fuera de servicio",
+      "hora_operativo": null,
+      "declarado_por": "",
+      "respuestas": 0,
+      "consultas": 0,
+      "proyeccion": "",
+      "ultimo_estado": "Sin respuesta del taller al corte (21 dic 18:07).",
+      "horometro": "1109",
+      "hora_ultima_respuesta": null
+    },
+    {
+      "id": "BOT-20261221-114",
+      "reportado_por": "Sin registro",
+      "hora": "2026-12-21T17:39:38-03:00",
+      "equipo": "Excavadora Komatsu Pc-200",
+      "codigo": "EX-04",
+      "hora_reporte": "2026-12-21T17:39:38-03:00",
+      "detalle": "Falta refrigerante.",
+      "patente": "KJTG-12",
+      "area": "Tren de bombas",
+      "usuario": "Fernando Araya",
+      "estado": "fuera de servicio",
+      "hora_operativo": null,
+      "declarado_por": "",
+      "respuestas": 0,
+      "consultas": 0,
+      "proyeccion": "",
+      "ultimo_estado": "Sin respuesta del taller al corte (21 dic 18:07).",
+      "horometro": "",
+      "hora_ultima_respuesta": null
     }
   ]
 }
