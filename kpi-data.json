@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22T16:25:51-03:00",
+  "actualizado": "2026-12-22T18:28:53-03:00",
   "reportes": [
     {
       "id": "BOT-20261125-002",
@@ -2347,6 +2347,27 @@
       "ultimo_estado": "Equipo operativo (Ornella Rentamaq, 22 dic 15:13).",
       "horometro": "4789",
       "hora_ultima_respuesta": "2026-12-22T15:13:29-03:00"
+    },
+    {
+      "id": "BOT-20261222-119",
+      "reportado_por": "Sin registro",
+      "hora": "2026-12-22T17:13:08-03:00",
+      "equipo": "Retroexcavadora John Deere 310L",
+      "codigo": "REXA-04",
+      "hora_reporte": "2026-12-22T17:13:08-03:00",
+      "detalle": "Neumatico de REXA 04 fue subido a faenas y fue instalado por equipo mecánico",
+      "patente": "PYCS-18",
+      "area": "",
+      "usuario": "",
+      "estado": "operativo",
+      "hora_operativo": "2026-12-22T18:21:24-03:00",
+      "declarado_por": "Ornella Rentamaq",
+      "respuestas": 1,
+      "consultas": 1,
+      "proyeccion": "",
+      "ultimo_estado": "Rexa-04 operativo (Ornella Rentamaq, 22 dic 18:21).",
+      "horometro": "",
+      "hora_ultima_respuesta": "2026-12-22T18:21:24-03:00"
     }
   ]
 }
