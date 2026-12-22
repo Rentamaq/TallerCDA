@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22T12:28:14-03:00",
+  "actualizado": "2026-12-22T14:29:12-03:00",
   "reportes": [
     {
       "id": "BOT-20261125-002",
@@ -2317,15 +2317,15 @@
       "patente": "LPCZ-78",
       "area": "Muro poniente",
       "usuario": "Juan Araya",
-      "estado": "fuera de servicio",
-      "hora_operativo": null,
-      "declarado_por": "",
-      "respuestas": 0,
+      "estado": "operativo",
+      "hora_operativo": "2026-12-22T14:13:28-03:00",
+      "declarado_por": "Rene Luna",
+      "respuestas": 1,
       "consultas": 0,
       "proyeccion": "",
-      "ultimo_estado": "Sin respuesta del taller al corte (22 dic 10:25).",
+      "ultimo_estado": "Está operativo (Rene Luna, 22 dic 14:13).",
       "horometro": "10296",
-      "hora_ultima_respuesta": null
+      "hora_ultima_respuesta": "2026-12-22T14:13:28-03:00"
     },
     {
       "id": "BOT-20261222-118",
