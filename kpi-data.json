@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22T14:29:12-03:00",
+  "actualizado": "2026-12-22T15:28:11-03:00",
   "reportes": [
     {
       "id": "BOT-20261125-002",
@@ -2338,15 +2338,15 @@
       "patente": "N/A",
       "area": "Piscina 7000",
       "usuario": "Andruw Rojas",
-      "estado": "fuera de servicio",
-      "hora_operativo": null,
-      "declarado_por": "",
-      "respuestas": 0,
+      "estado": "operativo",
+      "hora_operativo": "2026-12-22T15:13:29-03:00",
+      "declarado_por": "Ornella Rentamaq",
+      "respuestas": 1,
       "consultas": 0,
       "proyeccion": "",
-      "ultimo_estado": "Sin respuesta del taller al corte (22 dic 10:25).",
+      "ultimo_estado": "Equipo operativo (Ornella Rentamaq, 22 dic 15:13).",
       "horometro": "4789",
-      "hora_ultima_respuesta": null
+      "hora_ultima_respuesta": "2026-12-22T15:13:29-03:00"
     }
   ]
 }
