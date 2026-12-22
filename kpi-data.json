@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22T15:28:11-03:00",
+  "actualizado": "2026-12-22T16:25:51-03:00",
   "reportes": [
     {
       "id": "BOT-20261125-002",
@@ -2149,15 +2149,15 @@
       "patente": "RBDK-92",
       "area": "fase 6, area mina",
       "usuario": "Alfonso pasten",
-      "estado": "fuera de servicio",
-      "hora_operativo": null,
-      "declarado_por": "",
-      "respuestas": 1,
+      "estado": "operativo",
+      "hora_operativo": "2026-12-22T15:50:14-03:00",
+      "declarado_por": "Ornella Rentamaq",
+      "respuestas": 3,
       "consultas": 24,
       "proyeccion": "Se coordinará con supervisor mina para realizar cambio de calzas; mientras tanto los técnicos van en camino al equipo (German, 21 dic 15:12).",
-      "ultimo_estado": "Se coordinará con supervisor mina para realizar cambio de calzas , mientras tanto los técnicos van en camino al equipo (German, 21 dic 15:12). Sigue fuera de servicio.",
+      "ultimo_estado": "Equipo atendido (Ornella Rentamaq, 22 dic 15:50).",
       "horometro": "12889",
-      "hora_ultima_respuesta": "2026-12-21T15:12:31-03:00"
+      "hora_ultima_respuesta": "2026-12-22T15:50:14-03:00"
     },
     {
       "id": "BOT-20261221-110",
@@ -2296,15 +2296,15 @@
       "patente": "PYCS-18",
       "area": "",
       "usuario": "",
-      "estado": "fuera de servicio",
-      "hora_operativo": null,
-      "declarado_por": "",
-      "respuestas": 0,
+      "estado": "operativo",
+      "hora_operativo": "2026-12-22T15:39:11-03:00",
+      "declarado_por": "Ornella Rentamaq",
+      "respuestas": 1,
       "consultas": 0,
       "proyeccion": "",
-      "ultimo_estado": "Sin respuesta del taller al corte (22 dic 10:25).",
+      "ultimo_estado": "Equipo operativo (Ornella Rentamaq, 22 dic 15:39).",
       "horometro": "",
-      "hora_ultima_respuesta": null
+      "hora_ultima_respuesta": "2026-12-22T15:39:11-03:00"
     },
     {
       "id": "BOT-20261222-117",
