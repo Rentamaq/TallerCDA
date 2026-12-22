@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-21T18:33:52-03:00",
+  "actualizado": "2026-12-22T09:31:30-03:00",
   "reportes": [
     {
       "id": "BOT-20261125-002",
@@ -2262,6 +2262,27 @@
       "proyeccion": "",
       "ultimo_estado": "Sin respuesta del taller al corte (21 dic 18:07).",
       "horometro": "",
+      "hora_ultima_respuesta": null
+    },
+    {
+      "id": "BOT-20261222-115",
+      "reportado_por": "Fernanda Alzamora",
+      "hora": "2026-12-22T08:27:50-03:00",
+      "equipo": "Camion Tolva Renault K480",
+      "codigo": "CTA-71",
+      "hora_reporte": "2026-12-22T08:27:50-03:00",
+      "detalle": "Neumático posición 11 pinchado.",
+      "patente": "SGPW-59",
+      "area": "Piscina 7000",
+      "usuario": "Matías Salazar",
+      "estado": "fuera de servicio",
+      "hora_operativo": null,
+      "declarado_por": "",
+      "respuestas": 0,
+      "consultas": 1,
+      "proyeccion": "",
+      "ultimo_estado": "Sin respuesta del taller al corte (22 dic 09:26).",
+      "horometro": "4880",
       "hora_ultima_respuesta": null
     }
   ]
