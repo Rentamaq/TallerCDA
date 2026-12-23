@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23T12:24:56-03:00",
+  "actualizado": "2026-12-23T14:31:19-03:00",
   "reportes": [
     {
       "id": "BOT-20261125-002",
@@ -2422,15 +2422,36 @@
       "patente": "TFPL-32",
       "area": "Donde dispongan",
       "usuario": "Supervisor de mina",
+      "estado": "operativo",
+      "hora_operativo": "2026-12-23T13:32:50-03:00",
+      "declarado_por": "Rodrigo Meza",
+      "respuestas": 2,
+      "consultas": 7,
+      "proyeccion": "",
+      "ultimo_estado": "Ya se revisó equipo! (Rodrigo Meza, 23 dic 13:32). Cerrado como operativo a pedido de Rene Luna (23 dic ~14:00 Chile).",
+      "horometro": "4926",
+      "hora_ultima_respuesta": "2026-12-23T13:32:50-03:00"
+    },
+    {
+      "id": "BOT-20261223-123",
+      "reportado_por": "Fernanda Alzamora",
+      "hora": "2026-12-23T14:05:19-03:00",
+      "equipo": "Camioneta Toyota Hilux Dcab Mt 4X4 2.4",
+      "codigo": "CMT-148",
+      "hora_reporte": "2026-12-23T14:05:19-03:00",
+      "detalle": "Buenas tardes\nEquipo: camioneta \nCod. Interno: cmt 148\nHorometro: 89782\nUsuario: Felipe Parra\nUbicación: Piscina 7000\nDetalles: foco delantero izquierdo suelto, no enciende (la camioneta ingresa por área mina)",
+      "patente": "TXZZ-63",
+      "area": "Piscina 7000",
+      "usuario": "Fernanda Alzamora",
       "estado": "fuera de servicio",
       "hora_operativo": null,
       "declarado_por": "",
       "respuestas": 1,
-      "consultas": 0,
+      "consultas": 1,
       "proyeccion": "",
-      "ultimo_estado": "@Supervisor A. Mina luego de ver ex-21 se revisará rex-23 . Para evaluar estado",
-      "horometro": "4926",
-      "hora_ultima_respuesta": "2026-12-23T09:18:18-03:00"
+      "ultimo_estado": "Buenas tardes señorita. Puede bajar equipo a taller ?",
+      "horometro": "89782",
+      "hora_ultima_respuesta": "2026-12-23T14:11:17-03:00"
     }
   ]
 }
