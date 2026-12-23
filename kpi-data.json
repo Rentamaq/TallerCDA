@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23T16:27:59-03:00",
+  "actualizado": "2026-12-23T17:25:36-03:00",
   "reportes": [
     {
       "id": "BOT-20261125-002",
@@ -2443,15 +2443,15 @@
       "patente": "TXZZ-63",
       "area": "Piscina 7000",
       "usuario": "Fernanda Alzamora",
-      "estado": "fuera de servicio",
-      "hora_operativo": null,
-      "declarado_por": "",
-      "respuestas": 1,
+      "estado": "operativo",
+      "hora_operativo": "2026-12-23T16:27:09-03:00",
+      "declarado_por": "Rodrigo Meza",
+      "respuestas": 2,
       "consultas": 1,
       "proyeccion": "",
-      "ultimo_estado": "Buenas tardes señorita. Puede bajar equipo a taller ?",
+      "ultimo_estado": "CMT-148 quedó operativa (Rodrigo Meza, 23 dic 16:27).",
       "horometro": "89782",
-      "hora_ultima_respuesta": "2026-12-23T14:11:17-03:00"
+      "hora_ultima_respuesta": "2026-12-23T16:27:09-03:00"
     }
   ]
 }
