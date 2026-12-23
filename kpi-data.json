@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23T09:28:25-03:00",
+  "actualizado": "2026-12-23T12:24:56-03:00",
   "reportes": [
     {
       "id": "BOT-20261125-002",
@@ -2380,15 +2380,15 @@
       "patente": "RBDK-92",
       "area": "Fase 6",
       "usuario": "Supervisor de mina",
-      "estado": "fuera de servicio",
-      "hora_operativo": null,
-      "declarado_por": "",
-      "respuestas": 1,
-      "consultas": 0,
+      "estado": "operativo",
+      "hora_operativo": "2026-12-23T11:41:58-03:00",
+      "declarado_por": "Rodrigo Meza",
+      "respuestas": 3,
+      "consultas": 2,
       "proyeccion": "",
-      "ultimo_estado": "@Supervisor A. Mina luego de ver ex-21 se revisará rex-23 . Para evaluar estado",
+      "ultimo_estado": "EX-21 EQUIPO OPERATIVO POR LO SOLICITADO. QUEDARÁ PENDIENTE REEMPLAZAR CALZAS.",
       "horometro": "",
-      "hora_ultima_respuesta": "2026-12-23T09:18:18-03:00"
+      "hora_ultima_respuesta": "2026-12-23T11:41:58-03:00"
     },
     {
       "id": "BOT-20261223-121",
