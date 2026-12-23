@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22T18:28:53-03:00",
+  "actualizado": "2026-12-23T09:28:25-03:00",
   "reportes": [
     {
       "id": "BOT-20261125-002",
@@ -2368,6 +2368,69 @@
       "ultimo_estado": "Rexa-04 operativo (Ornella Rentamaq, 22 dic 18:21).",
       "horometro": "",
       "hora_ultima_respuesta": "2026-12-22T18:21:24-03:00"
+    },
+    {
+      "id": "BOT-20261223-120",
+      "reportado_por": "Supervisor de mina",
+      "hora": "2026-12-23T08:56:35-03:00",
+      "equipo": "Excavadora Caterpillar 345Gc",
+      "codigo": "EX-21",
+      "hora_reporte": "2026-12-23T08:56:35-03:00",
+      "detalle": "Hola buen dia\nEquipo: excavadora \nCod. Interno: ex21\nHorometro 12917\nUsuario: Juan adones\nUbicación: fase 6\nDetalles: se solicita su apoyo en cambio de calzas y chequear soltura de pernos en anillo del pasador así mismo le adjunto imágenes para ver si se puede operar así o se detiene gracias",
+      "patente": "RBDK-92",
+      "area": "Fase 6",
+      "usuario": "Supervisor de mina",
+      "estado": "fuera de servicio",
+      "hora_operativo": null,
+      "declarado_por": "",
+      "respuestas": 1,
+      "consultas": 0,
+      "proyeccion": "",
+      "ultimo_estado": "@Supervisor A. Mina luego de ver ex-21 se revisará rex-23 . Para evaluar estado",
+      "horometro": "",
+      "hora_ultima_respuesta": "2026-12-23T09:18:18-03:00"
+    },
+    {
+      "id": "BOT-20261223-121",
+      "reportado_por": "Supervisor de mina",
+      "hora": "2026-12-23T08:59:19-03:00",
+      "equipo": "Excavadora Caterpillar 320Gx",
+      "codigo": "EX-23",
+      "hora_reporte": "2026-12-23T08:59:19-03:00",
+      "detalle": "Equipo:retroexcavadora \nCod. Interno: ex23\nUsuario: marco elgueta",
+      "patente": "RXLW-79",
+      "area": "",
+      "usuario": "Supervisor de mina",
+      "estado": "fuera de servicio",
+      "hora_operativo": null,
+      "declarado_por": "",
+      "respuestas": 0,
+      "consultas": 0,
+      "proyeccion": "",
+      "ultimo_estado": "Sin respuesta del taller al corte (23 dic 09:26).",
+      "horometro": "",
+      "hora_ultima_respuesta": null
+    },
+    {
+      "id": "BOT-20261223-122",
+      "reportado_por": "Supervisor de mina",
+      "hora": "2026-12-23T09:14:39-03:00",
+      "equipo": "Retroexcavadora Caterpillar 416",
+      "codigo": "REX-23",
+      "hora_reporte": "2026-12-23T09:14:39-03:00",
+      "detalle": "Equipo: retroexcavadora \nCod.interno: rex23\nHorometro:4926\nUsuario: marco elgueta \nUbicacion: donde dispongan\nDetalles: revisar fuga en cilindro de volteo, falta engrase y desgaste de taloneras",
+      "patente": "TFPL-32",
+      "area": "Donde dispongan",
+      "usuario": "Supervisor de mina",
+      "estado": "fuera de servicio",
+      "hora_operativo": null,
+      "declarado_por": "",
+      "respuestas": 1,
+      "consultas": 0,
+      "proyeccion": "",
+      "ultimo_estado": "@Supervisor A. Mina luego de ver ex-21 se revisará rex-23 . Para evaluar estado",
+      "horometro": "4926",
+      "hora_ultima_respuesta": "2026-12-23T09:18:18-03:00"
     }
   ]
 }
