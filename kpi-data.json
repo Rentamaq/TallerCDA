@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-24T11:30:50-03:00",
+  "actualizado": "2026-12-24T13:23:05-03:00",
   "reportes": [
     {
       "id": "BOT-20261125-002",
@@ -2506,15 +2506,36 @@
       "patente": "RJDL-87",
       "area": "3 perlas (Mina)",
       "usuario": "Felipe Parra",
+      "estado": "operativo",
+      "hora_operativo": "2026-12-24T12:53:44-03:00",
+      "declarado_por": "Rodrigo Meza",
+      "respuestas": 2,
+      "consultas": 0,
+      "proyeccion": "Buen día estimado. Equipo se atenderá en 4 horas. (Rodrigo Meza, 24 Dec 10:35 Chile)",
+      "ultimo_estado": "EXA -39 equipo quedó operativo por lo solicitado sobre paradas de emergencia",
+      "horometro": "",
+      "hora_ultima_respuesta": "2026-12-24T12:53:44-03:00"
+    },
+    {
+      "id": "BOT-20261224-127",
+      "reportado_por": "Sin registro",
+      "hora": "2026-12-24T12:37:49-03:00",
+      "equipo": "Excavadora John Deere 210G",
+      "codigo": "EXA-35",
+      "hora_reporte": "2026-12-24T12:37:49-03:00",
+      "detalle": "Equipo: Excavadora \nCod.interno: Exa-35\nHorometro 4638\nUsuario: Cristian Castro\nUbicacion: TK 42\nDetalles: Revisar tensado orugas y pértiga no enciende",
+      "patente": "SCBB-71",
+      "area": "TK 42",
+      "usuario": "",
       "estado": "fuera de servicio",
       "hora_operativo": null,
       "declarado_por": "",
       "respuestas": 1,
       "consultas": 0,
-      "proyeccion": "Buen día estimado. Equipo se atenderá en 4 horas. (Rodrigo Meza, 24 Dec 10:35 Chile)",
-      "ultimo_estado": "Buen día estimado. Equipo se atenderá en 4 horas.",
+      "proyeccion": "Buenas tardes. Se atenderá equipo en 3 horas (Rodrigo Meza, 24 Dec 12:53 Chile)",
+      "ultimo_estado": "Buenas tardes. Se atenderá equipo en 3 horas",
       "horometro": "",
-      "hora_ultima_respuesta": "2026-12-24T10:35:50-03:00"
+      "hora_ultima_respuesta": "2026-12-24T12:53:17-03:00"
     }
   ]
 }
