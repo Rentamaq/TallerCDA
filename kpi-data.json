@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-24T09:23:49-03:00",
+  "actualizado": "2026-12-24T11:30:50-03:00",
   "reportes": [
     {
       "id": "BOT-20261125-002",
@@ -2494,6 +2494,27 @@
       "ultimo_estado": "Sin respuesta del taller al corte (24 dic 09:12).",
       "horometro": "",
       "hora_ultima_respuesta": null
+    },
+    {
+      "id": "BOT-20261224-126",
+      "reportado_por": "Johan Contreras",
+      "hora": "2026-12-24T10:34:12-03:00",
+      "equipo": "Excavadora Cat 320Gc",
+      "codigo": "EXA-39",
+      "hora_reporte": "2026-12-24T10:34:12-03:00",
+      "detalle": "Equipo: Excavadora \nCod.interno: Exa-39\nHorometro \nUsuario: Felipe Parra\nUbicacion: 3 perlas (Mina)\nDetalles: Equipo no le funciona ninguna parada de emergencia",
+      "patente": "RJDL-87",
+      "area": "3 perlas (Mina)",
+      "usuario": "Felipe Parra",
+      "estado": "fuera de servicio",
+      "hora_operativo": null,
+      "declarado_por": "",
+      "respuestas": 1,
+      "consultas": 0,
+      "proyeccion": "Buen día estimado. Equipo se atenderá en 4 horas. (Rodrigo Meza, 24 Dec 10:35 Chile)",
+      "ultimo_estado": "Buen día estimado. Equipo se atenderá en 4 horas.",
+      "horometro": "",
+      "hora_ultima_respuesta": "2026-12-24T10:35:50-03:00"
     }
   ]
 }
