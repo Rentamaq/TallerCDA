@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23T17:25:36-03:00",
+  "actualizado": "2026-12-24T08:30:57-03:00",
   "reportes": [
     {
       "id": "BOT-20261125-002",
@@ -2452,6 +2452,27 @@
       "ultimo_estado": "CMT-148 quedó operativa (Rodrigo Meza, 23 dic 16:27).",
       "horometro": "89782",
       "hora_ultima_respuesta": "2026-12-23T16:27:09-03:00"
+    },
+    {
+      "id": "BOT-20261224-124",
+      "reportado_por": "Sin registro",
+      "hora": "2026-12-24T08:15:52-03:00",
+      "equipo": "Retroexcavadora John Deere 310L",
+      "codigo": "REX-07",
+      "hora_reporte": "2026-12-24T08:15:52-03:00",
+      "detalle": "Equipo: Retroexcavadora\nCod.interno: Rex 07\nHorometro 7961\nUsuario: Julio Torres\nUbicacion: Final correa 8 (sal antigua)\nDetalles: Equipos debe ser bajado a taller por problemas de agripamiento pasadores de balde, filtración por reten delantero y aguilón se carga hacia un lado",
+      "patente": "LJKV-92",
+      "area": "Final correa 8 (sal antigua)",
+      "usuario": "",
+      "estado": "fuera de servicio",
+      "hora_operativo": null,
+      "declarado_por": "",
+      "respuestas": 0,
+      "consultas": 0,
+      "proyeccion": "",
+      "ultimo_estado": "Sin respuesta del taller al corte (24 dic 08:24).",
+      "horometro": "",
+      "hora_ultima_respuesta": null
     }
   ]
 }
