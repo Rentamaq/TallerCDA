@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-24T08:30:57-03:00",
+  "actualizado": "2026-12-24T09:23:49-03:00",
   "reportes": [
     {
       "id": "BOT-20261125-002",
@@ -2471,6 +2471,27 @@
       "consultas": 0,
       "proyeccion": "",
       "ultimo_estado": "Sin respuesta del taller al corte (24 dic 08:24).",
+      "horometro": "",
+      "hora_ultima_respuesta": null
+    },
+    {
+      "id": "BOT-20261224-125",
+      "reportado_por": "Sin registro",
+      "hora": "2026-12-24T09:02:41-03:00",
+      "equipo": "Retroexcavadora Caterpillar 426F2",
+      "codigo": "REX-24",
+      "hora_reporte": "2026-12-24T09:02:41-03:00",
+      "detalle": "Buenos dias estimados adjunto fotografías de piezas Rota viela  H  de retro excavadora 24 ubicación del equipo planta concentradora",
+      "patente": "TFRV-16",
+      "area": "",
+      "usuario": "",
+      "estado": "fuera de servicio",
+      "hora_operativo": null,
+      "declarado_por": "",
+      "respuestas": 0,
+      "consultas": 0,
+      "proyeccion": "",
+      "ultimo_estado": "Sin respuesta del taller al corte (24 dic 09:12).",
       "horometro": "",
       "hora_ultima_respuesta": null
     }
