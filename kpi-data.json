@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25T10:29:13-03:00",
+  "actualizado": "2026-12-25T19:24:10-03:00",
   "reportes": [
     {
       "id": "BOT-20261125-002",
@@ -2464,15 +2464,15 @@
       "patente": "LJKV-92",
       "area": "Final correa 8 (sal antigua)",
       "usuario": "",
-      "estado": "fuera de servicio",
-      "hora_operativo": null,
-      "declarado_por": "",
-      "respuestas": 0,
-      "consultas": 0,
+      "estado": "operativo",
+      "hora_operativo": "2026-12-25T19:21:35-03:00",
+      "declarado_por": "Rodrigo Meza",
+      "respuestas": 4,
+      "consultas": 1,
       "proyeccion": "",
-      "ultimo_estado": "Sin respuesta del taller al corte (24 dic 08:24).",
+      "ultimo_estado": "Equipo fue revisado por técnicos y me indican que quedó funcionando de manera normal .",
       "horometro": "",
-      "hora_ultima_respuesta": null
+      "hora_ultima_respuesta": "2026-12-25T19:21:35-03:00"
     },
     {
       "id": "BOT-20261224-125",
