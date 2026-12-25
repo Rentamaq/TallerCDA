@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-24T13:23:05-03:00",
+  "actualizado": "2026-12-25T10:29:13-03:00",
   "reportes": [
     {
       "id": "BOT-20261125-002",
@@ -2485,15 +2485,15 @@
       "patente": "TFRV-16",
       "area": "",
       "usuario": "",
-      "estado": "fuera de servicio",
-      "hora_operativo": null,
-      "declarado_por": "",
-      "respuestas": 0,
+      "estado": "operativo",
+      "hora_operativo": "2026-12-25T09:53:01-03:00",
+      "declarado_por": "Rodrigo Meza",
+      "respuestas": 3,
       "consultas": 0,
       "proyeccion": "",
-      "ultimo_estado": "Sin respuesta del taller al corte (24 dic 09:12).",
+      "ultimo_estado": "[image] Rex-24 queda operativa en taller para retiro.   •Reemplazo de biela H \n- Remplazo de neumático posición 1\n- reparación sistema de luces.\n- lubricación general.\n- Rotación de cuchillas",
       "horometro": "",
-      "hora_ultima_respuesta": null
+      "hora_ultima_respuesta": "2026-12-25T09:53:10-03:00"
     },
     {
       "id": "BOT-20261224-126",
