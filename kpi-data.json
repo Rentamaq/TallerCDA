@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25T19:24:10-03:00",
+  "actualizado": "2026-12-26T11:27:12-03:00",
   "reportes": [
     {
       "id": "BOT-20261125-002",
@@ -2536,6 +2536,27 @@
       "ultimo_estado": "Buenas tardes. Se atenderá equipo en 3 horas",
       "horometro": "",
       "hora_ultima_respuesta": "2026-12-24T12:53:17-03:00"
+    },
+    {
+      "id": "BOT-20261226-128",
+      "reportado_por": "Supervisor de mina",
+      "hora": "2026-12-26T11:01:03-03:00",
+      "equipo": "Camion Aljibe Scania P450B8X4Xt",
+      "codigo": "CA-27",
+      "hora_reporte": "2026-12-26T11:01:03-03:00",
+      "detalle": "Se solicita asistencia por pinchazo de neumático porfa.",
+      "patente": "RBLJ-92",
+      "area": "Muro sur",
+      "usuario": "Supervisor de mina",
+      "estado": "fuera de servicio",
+      "hora_operativo": null,
+      "declarado_por": "",
+      "respuestas": 0,
+      "consultas": 0,
+      "proyeccion": "",
+      "ultimo_estado": "Sin respuesta del taller al corte (26 dic 11:15).",
+      "horometro": "",
+      "hora_ultima_respuesta": null
     }
   ]
 }
