@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-26T11:27:12-03:00",
+  "actualizado": "2026-12-26T18:25:19-03:00",
   "reportes": [
     {
       "id": "BOT-20261125-002",
@@ -2548,15 +2548,15 @@
       "patente": "RBLJ-92",
       "area": "Muro sur",
       "usuario": "Supervisor de mina",
-      "estado": "fuera de servicio",
-      "hora_operativo": null,
-      "declarado_por": "",
-      "respuestas": 0,
+      "estado": "operativo",
+      "hora_operativo": "2026-12-26T17:57:36-03:00",
+      "declarado_por": "Rodrigo Meza",
+      "respuestas": 1,
       "consultas": 0,
       "proyeccion": "",
-      "ultimo_estado": "Sin respuesta del taller al corte (26 dic 11:15).",
+      "ultimo_estado": "@Supervisor A. Mina CA-27 queda operativo en taller. Se reemplazó neumático en mal estado, por uno nuevo.",
       "horometro": "",
-      "hora_ultima_respuesta": null
+      "hora_ultima_respuesta": "2026-12-26T17:57:36-03:00"
     }
   ]
 }
