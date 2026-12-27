@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-26T18:25:19-03:00",
+  "actualizado": "2026-12-27T09:29:18-03:00",
   "reportes": [
     {
       "id": "BOT-20261125-002",
@@ -2557,6 +2557,27 @@
       "ultimo_estado": "@Supervisor A. Mina CA-27 queda operativo en taller. Se reemplazó neumático en mal estado, por uno nuevo.",
       "horometro": "",
       "hora_ultima_respuesta": "2026-12-26T17:57:36-03:00"
+    },
+    {
+      "id": "BOT-20261227-129",
+      "reportado_por": "Johan Contreras",
+      "hora": "2026-12-27T08:36:30-03:00",
+      "equipo": "Excavadora Caterpillar 333",
+      "codigo": "EXA-02",
+      "hora_reporte": "2026-12-27T08:36:30-03:00",
+      "detalle": "Buenos días estimados \nEquipo: Excavadora \nCod.interno: Exa-02\nHorometro 4827\nUsuario: Patricio Pizarro\nUbicacion: Piscina 7000\nDetalles: Equipo requiere de lubricación y relleno de adblue",
+      "patente": "N/A",
+      "area": "Piscina 7000",
+      "usuario": "Patricio Pizarro",
+      "estado": "fuera de servicio",
+      "hora_operativo": null,
+      "declarado_por": "",
+      "respuestas": 1,
+      "consultas": 0,
+      "proyeccion": "",
+      "ultimo_estado": "Buen día. Equipo de esas áreas se atenderán hoy durante el día",
+      "horometro": "4827",
+      "hora_ultima_respuesta": "2026-12-27T08:39:36-03:00"
     }
   ]
 }
