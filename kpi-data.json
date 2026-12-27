@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-27T09:29:18-03:00",
+  "actualizado": "2026-12-27T14:29:35-03:00",
   "reportes": [
     {
       "id": "BOT-20261125-002",
@@ -2578,6 +2578,25 @@
       "ultimo_estado": "Buen día. Equipo de esas áreas se atenderán hoy durante el día",
       "horometro": "4827",
       "hora_ultima_respuesta": "2026-12-27T08:39:36-03:00"
+    },
+    {
+      "id": "BOT-20261227-130",
+      "reportado_por": "Rodrigo Meza",
+      "hora": "2026-12-27T14:26:20-03:00",
+      "equipo": "Camioneta Toyota Hilux Dcab Mt 4X4 2.4",
+      "codigo": "CMT-104",
+      "hora_reporte": "2026-12-27T14:26:20-03:00",
+      "detalle": "Cmt-104 quedará fuera de servicio por ruido en componente de distribución.",
+      "patente": "TFBF-27",
+      "area": "",
+      "usuario": "Rodrigo Meza",
+      "estado": "fuera de servicio",
+      "hora_operativo": null,
+      "declarado_por": "",
+      "respuestas": 0,
+      "consultas": 0,
+      "proyeccion": "",
+      "ultimo_estado": "Cmt-104 quedará fuera de servicio por ruido en componente de distribución."
     }
   ]
 }
