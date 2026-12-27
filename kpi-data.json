@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-27T14:29:35-03:00",
+  "actualizado": "2026-12-27T16:26:35-03:00",
   "reportes": [
     {
       "id": "BOT-20261125-002",
@@ -2597,6 +2597,45 @@
       "consultas": 0,
       "proyeccion": "",
       "ultimo_estado": "Cmt-104 quedará fuera de servicio por ruido en componente de distribución."
+    },
+    {
+      "id": "BOT-20261227-131",
+      "reportado_por": "Johan Contreras",
+      "hora": "2026-12-27T15:48:39-03:00",
+      "equipo": "Excavadora John Deere 210P",
+      "codigo": "EXA-41",
+      "hora_reporte": "2026-12-27T15:48:39-03:00",
+      "detalle": "Excelente don Rodrigo 👏🏽 para mañana se podrá gestionar Adblue para la exa-41 que se encuentra trabajando detrás del stock o (le queda un poco menos de la mitad)",
+      "patente": "",
+      "area": "",
+      "usuario": "Johan Contreras",
+      "estado": "fuera de servicio",
+      "hora_operativo": null,
+      "declarado_por": "",
+      "respuestas": 1,
+      "consultas": 0,
+      "proyeccion": "Ok. Se deja coordinado para relleno mañana AM (Rodrigo Meza, 27 Dec 15:56 Chile)",
+      "ultimo_estado": "Ok. Se deja coordinado para relleno mañana AM",
+      "hora_ultima_respuesta": "2026-12-27T15:56:29-03:00"
+    },
+    {
+      "id": "BOT-20261227-132",
+      "reportado_por": "Rodrigo Meza",
+      "hora": "2026-12-27T16:18:49-03:00",
+      "equipo": "Excavadora Caterpillar 350",
+      "codigo": "EX-32",
+      "hora_reporte": "2026-12-27T16:18:49-03:00",
+      "detalle": "@Supervisor A. Mina ex-32 se realizó relleno de adblue, quedó full nivel. 🫡",
+      "patente": "VFLZ-94",
+      "area": "",
+      "usuario": "Rodrigo Meza",
+      "estado": "fuera de servicio",
+      "hora_operativo": null,
+      "declarado_por": "",
+      "respuestas": 0,
+      "consultas": 0,
+      "proyeccion": "",
+      "ultimo_estado": "@Supervisor A. Mina ex-32 se realizó relleno de adblue, quedó full nivel. 🫡"
     }
   ]
 }
