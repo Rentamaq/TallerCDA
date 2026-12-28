@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-27T16:26:35-03:00",
+  "actualizado": "2026-12-28T08:24:46-03:00",
   "reportes": [
     {
       "id": "BOT-20261125-002",
@@ -2569,15 +2569,15 @@
       "patente": "N/A",
       "area": "Piscina 7000",
       "usuario": "Patricio Pizarro",
-      "estado": "fuera de servicio",
-      "hora_operativo": null,
-      "declarado_por": "",
-      "respuestas": 1,
-      "consultas": 0,
+      "estado": "operativo",
+      "hora_operativo": "2026-12-28T08:11:01-03:00",
+      "declarado_por": "Rodrigo Meza",
+      "respuestas": 2,
+      "consultas": 1,
       "proyeccion": "",
-      "ultimo_estado": "Buen día. Equipo de esas áreas se atenderán hoy durante el día",
+      "ultimo_estado": "Equipo operativo",
       "horometro": "4827",
-      "hora_ultima_respuesta": "2026-12-27T08:39:36-03:00"
+      "hora_ultima_respuesta": "2026-12-28T08:11:01-03:00"
     },
     {
       "id": "BOT-20261227-130",
