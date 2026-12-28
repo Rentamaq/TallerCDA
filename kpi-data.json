@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-28T12:34:14-03:00",
+  "actualizado": "2026-12-28T16:28:21-03:00",
   "reportes": [
     {
       "id": "BOT-20261125-002",
@@ -2527,15 +2527,15 @@
       "patente": "SCBB-71",
       "area": "TK 42",
       "usuario": "",
-      "estado": "fuera de servicio",
-      "hora_operativo": null,
-      "declarado_por": "",
-      "respuestas": 1,
+      "estado": "operativo",
+      "hora_operativo": "2026-12-28T15:55:00-03:00",
+      "declarado_por": "Rodrigo Meza",
+      "respuestas": 2,
       "consultas": 0,
       "proyeccion": "Buenas tardes. Se atenderá equipo en 3 horas (Rodrigo Meza, 24 Dec 12:53 Chile)",
-      "ultimo_estado": "Buenas tardes. Se atenderá equipo en 3 horas",
+      "ultimo_estado": "Exa-35 se reemplaza pértiga y queda operativa",
       "horometro": "",
-      "hora_ultima_respuesta": "2026-12-24T12:53:17-03:00"
+      "hora_ultima_respuesta": "2026-12-28T15:55:00-03:00"
     },
     {
       "id": "BOT-20261226-128",
