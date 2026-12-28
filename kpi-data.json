@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-28T10:25:53-03:00",
+  "actualizado": "2026-12-28T11:34:27-03:00",
   "reportes": [
     {
       "id": "BOT-20261125-002",
@@ -2609,14 +2609,14 @@
       "patente": "",
       "area": "",
       "usuario": "Johan Contreras",
-      "estado": "fuera de servicio",
-      "hora_operativo": null,
-      "declarado_por": "",
-      "respuestas": 1,
+      "estado": "operativo",
+      "hora_operativo": "2026-12-28T11:12:58-03:00",
+      "declarado_por": "Rodrigo Meza",
+      "respuestas": 4,
       "consultas": 0,
       "proyeccion": "Ok. Se deja coordinado para relleno mañana AM (Rodrigo Meza, 27 Dec 15:56 Chile)",
-      "ultimo_estado": "Ok. Se deja coordinado para relleno mañana AM",
-      "hora_ultima_respuesta": "2026-12-27T15:56:29-03:00"
+      "ultimo_estado": "Exa-41 equipo operativo por lo solicitado.",
+      "hora_ultima_respuesta": "2026-12-28T11:12:58-03:00"
     },
     {
       "id": "BOT-20261227-132",
