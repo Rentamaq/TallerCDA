@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-28T08:24:46-03:00",
+  "actualizado": "2026-12-28T09:29:02-03:00",
   "reportes": [
     {
       "id": "BOT-20261125-002",
@@ -2629,13 +2629,33 @@
       "patente": "VFLZ-94",
       "area": "",
       "usuario": "Rodrigo Meza",
+      "estado": "operativo",
+      "hora_operativo": "2026-12-28T08:45:19-03:00",
+      "declarado_por": "Rodrigo Meza",
+      "respuestas": 1,
+      "consultas": 1,
+      "proyeccion": "",
+      "ultimo_estado": "Equipo operativo",
+      "hora_ultima_respuesta": "2026-12-28T08:45:19-03:00"
+    },
+    {
+      "id": "BOT-20261228-133",
+      "reportado_por": "Supervisor de mina",
+      "hora": "2026-12-28T09:14:32-03:00",
+      "equipo": "Excavadora Komatsu Pc300",
+      "codigo": "EXA-19",
+      "hora_reporte": "2026-12-28T09:14:32-03:00",
+      "detalle": "Hola buen dia \nEquipo: excavadora \nCod. Interno: exa19\nUsuario: yimi rojas\nUbicación: 3 perlas \nDetalle: se solicita asistencia para chequeo del aire acondicionado no enfría",
+      "patente": "THYG-91",
+      "area": "",
+      "usuario": "Supervisor de mina",
       "estado": "fuera de servicio",
       "hora_operativo": null,
       "declarado_por": "",
       "respuestas": 0,
       "consultas": 0,
       "proyeccion": "",
-      "ultimo_estado": "@Supervisor A. Mina ex-32 se realizó relleno de adblue, quedó full nivel. 🫡"
+      "ultimo_estado": "Hola buen dia \nEquipo: excavadora \nCod. Interno: exa19\nUsuario: yimi rojas\nUbicación: 3 perlas \nDetalle: se solicita asistencia para chequeo del aire acondicionado no enfría"
     }
   ]
 }
