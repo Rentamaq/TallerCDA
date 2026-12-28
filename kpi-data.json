@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-28T11:34:27-03:00",
+  "actualizado": "2026-12-28T12:34:14-03:00",
   "reportes": [
     {
       "id": "BOT-20261125-002",
@@ -2675,6 +2675,27 @@
       "consultas": 0,
       "proyeccion": "",
       "ultimo_estado": "Buen dia!! Ex11 tiene el espejo retrovisor en malas condiciones, como estan trabajando con tuberias y hay personal en el area personal de teck esta solicitando reponerlo oara seguridad de los implicados en la pega del dewatering\nSera posible reponerlo?\nGracias!"
+    },
+    {
+      "id": "BOT-20261228-135",
+      "reportado_por": "David Trigo",
+      "hora": "2026-12-28T12:00:40-03:00",
+      "equipo": "Camion Aljibe Renault C440",
+      "codigo": "CAA-04",
+      "hora_reporte": "2026-12-28T12:00:40-03:00",
+      "detalle": "Luz baja izquierda quemada.",
+      "patente": "TZWS-81",
+      "area": "Deposito Relaves",
+      "usuario": "Andres Barraza",
+      "estado": "fuera de servicio",
+      "hora_operativo": null,
+      "declarado_por": "",
+      "respuestas": 0,
+      "consultas": 1,
+      "proyeccion": "",
+      "ultimo_estado": "Sin respuesta del taller al corte (28 dic 12:31).",
+      "horometro": "",
+      "hora_ultima_respuesta": null
     }
   ]
 }
