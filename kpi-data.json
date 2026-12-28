@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-28T16:28:21-03:00",
+  "actualizado": "2026-12-28T18:26:24-03:00",
   "reportes": [
     {
       "id": "BOT-20261125-002",
@@ -2649,13 +2649,14 @@
       "patente": "THYG-91",
       "area": "",
       "usuario": "Supervisor de mina",
-      "estado": "fuera de servicio",
-      "hora_operativo": null,
-      "declarado_por": "",
-      "respuestas": 0,
+      "estado": "operativo",
+      "hora_operativo": "2026-12-28T17:35:44-03:00",
+      "declarado_por": "Rodrigo Meza",
+      "respuestas": 2,
       "consultas": 0,
       "proyeccion": "",
-      "ultimo_estado": "Hola buen dia \nEquipo: excavadora \nCod. Interno: exa19\nUsuario: yimi rojas\nUbicación: 3 perlas \nDetalle: se solicita asistencia para chequeo del aire acondicionado no enfría"
+      "ultimo_estado": "Exa-19 equipo queda operativo bajo observación de funcionamiento a/c",
+      "hora_ultima_respuesta": "2026-12-28T17:35:44-03:00"
     },
     {
       "id": "BOT-20261228-134",
@@ -2696,6 +2697,45 @@
       "ultimo_estado": "Sin respuesta del taller al corte (28 dic 12:31).",
       "horometro": "",
       "hora_ultima_respuesta": null
+    },
+    {
+      "id": "BOT-20261228-136",
+      "reportado_por": "Sin registro",
+      "hora": "2026-12-28T17:38:33-03:00",
+      "equipo": "Grua Horquilla Manitou M-X 50-4 P",
+      "codigo": "GH-06",
+      "hora_reporte": "2026-12-28T17:38:33-03:00",
+      "detalle": "Buenas tardes\nEquipo:  grúa horquilla \nCod.interno gh-06\nHorometro: 1823\nPatente: Sp\nUsuario:  Pedro Arancibia \nUbicacion: frente al portal \nDetalles: falta tapa deposito refrigerante.\nDepósito de refrigerante quebrado",
+      "patente": "RYWY-61",
+      "area": "",
+      "usuario": "Sin registro",
+      "estado": "fuera de servicio",
+      "hora_operativo": null,
+      "declarado_por": "",
+      "respuestas": 1,
+      "consultas": 0,
+      "proyeccion": "",
+      "ultimo_estado": "Buenas tardes estimado. Ese es depósito de agua para limpia parabrisas. No impide su funcionamiento",
+      "hora_ultima_respuesta": "2026-12-28T17:55:19-03:00"
+    },
+    {
+      "id": "BOT-20261228-137",
+      "reportado_por": "Sin registro",
+      "hora": "2026-12-28T17:45:41-03:00",
+      "equipo": "Miniexcavadora Caterpillar 303",
+      "codigo": "MEXA-01",
+      "hora_reporte": "2026-12-28T17:45:41-03:00",
+      "detalle": "Buenas tardes\nEquipo: Mini Excavadora\nCod.interno MEXA 01\nHorometro: 1126\nPatente: Sp\nUsuario: Claudio Contreras\nUbicacion: Muro Poniente Deposito Relaves\nDetalles: Sin aire acondicionado",
+      "patente": "TZCB-95",
+      "area": "",
+      "usuario": "Sin registro",
+      "estado": "fuera de servicio",
+      "hora_operativo": null,
+      "declarado_por": "",
+      "respuestas": 0,
+      "consultas": 0,
+      "proyeccion": "",
+      "ultimo_estado": "Buenas tardes\nEquipo: Mini Excavadora\nCod.interno MEXA 01\nHorometro: 1126\nPatente: Sp\nUsuario: Claudio Contreras\nUbicacion: Muro Poniente Deposito Relaves\nDetalles: Sin aire acondicionado"
     }
   ]
 }
