@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-28T09:29:02-03:00",
+  "actualizado": "2026-12-28T10:25:53-03:00",
   "reportes": [
     {
       "id": "BOT-20261125-002",
@@ -2656,6 +2656,25 @@
       "consultas": 0,
       "proyeccion": "",
       "ultimo_estado": "Hola buen dia \nEquipo: excavadora \nCod. Interno: exa19\nUsuario: yimi rojas\nUbicación: 3 perlas \nDetalle: se solicita asistencia para chequeo del aire acondicionado no enfría"
+    },
+    {
+      "id": "BOT-20261228-134",
+      "reportado_por": "Sin registro",
+      "hora": "2026-12-28T09:37:43-03:00",
+      "equipo": "Excavadora Komatsu Pc-200",
+      "codigo": "EX-11",
+      "hora_reporte": "2026-12-28T09:37:43-03:00",
+      "detalle": "Buen dia!! Ex11 tiene el espejo retrovisor en malas condiciones, como estan trabajando con tuberias y hay personal en el area personal de teck esta solicitando reponerlo oara seguridad de los implicados en la pega del dewatering\nSera posible reponerlo?\nGracias!",
+      "patente": "KWKH-79",
+      "area": "",
+      "usuario": "",
+      "estado": "fuera de servicio",
+      "hora_operativo": null,
+      "declarado_por": "",
+      "respuestas": 0,
+      "consultas": 0,
+      "proyeccion": "",
+      "ultimo_estado": "Buen dia!! Ex11 tiene el espejo retrovisor en malas condiciones, como estan trabajando con tuberias y hay personal en el area personal de teck esta solicitando reponerlo oara seguridad de los implicados en la pega del dewatering\nSera posible reponerlo?\nGracias!"
     }
   ]
 }
