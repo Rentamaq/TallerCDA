@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-29T09:29:09-03:00",
+  "actualizado": "2026-12-29T10:29:27-03:00",
   "reportes": [
     {
       "id": "BOT-20261125-002",
@@ -297,11 +297,11 @@
       "estado": "fuera de servicio",
       "hora_operativo": null,
       "declarado_por": "",
-      "hora_ultima_respuesta": "2026-12-29T08:24:01-03:00",
+      "hora_ultima_respuesta": "2026-12-29T09:31:35-03:00",
       "respuestas": 6,
-      "consultas": 18,
+      "consultas": 19,
       "proyeccion": "En taller externo, proyección de 14 días, hasta el 28 dic (Rene Luna, 14 dic 15:25).",
-      "ultimo_estado": "Rene Luna, 29 dic 2026: CMT-77 aún no retorna de taller externo; sigue fuera de servicio. Se consultará diariamente a las 09:00 Chile si ya retornó."
+      "ultimo_estado": "cmt-77 continua en taller externo"
     },
     {
       "id": "BOT-20261130-016",
@@ -2670,14 +2670,14 @@
       "patente": "KWKH-79",
       "area": "",
       "usuario": "",
-      "estado": "fuera de servicio",
-      "hora_operativo": null,
-      "declarado_por": "",
-      "respuestas": 1,
+      "estado": "operativo",
+      "hora_operativo": "2026-12-29T09:54:10-03:00",
+      "declarado_por": "Rodrigo Meza",
+      "respuestas": 4,
       "consultas": 4,
       "proyeccion": "Se atendió equipo. Se debe realizar una mejora para la sujeción del espejo retrovisor. Esto quedará terminado mañana AM. (Rodrigo Meza, 28 Dec 18:34 Chile)",
-      "ultimo_estado": "Se atendió equipo. Se debe realizar una mejora para la sujeción del espejo retrovisor. Esto quedará terminado mañana AM.",
-      "hora_ultima_respuesta": "2026-12-28T18:34:48-03:00"
+      "ultimo_estado": "[image] Ex-11 queda operativa. Se retira retrovisor quebrado y se instala el correspondiente al equipo.",
+      "hora_ultima_respuesta": "2026-12-29T09:54:10-03:00"
     },
     {
       "id": "BOT-20261228-135",
@@ -2753,11 +2753,11 @@
       "estado": "fuera de servicio",
       "hora_operativo": null,
       "declarado_por": "",
-      "respuestas": 1,
+      "respuestas": 2,
       "consultas": 1,
       "proyeccion": "2 horas para su atención (Rodrigo Meza, 29 Dec 08:49 Chile)",
-      "ultimo_estado": "2 horas para su atención",
-      "hora_ultima_respuesta": "2026-12-29T08:49:26-03:00"
+      "ultimo_estado": "Se necesita que equipo baje a taller para realizar reparación .",
+      "hora_ultima_respuesta": "2026-12-29T09:32:31-03:00"
     },
     {
       "id": "BOT-20261229-139",
@@ -2774,11 +2774,32 @@
       "hora_operativo": null,
       "declarado_por": "",
       "respuestas": 1,
-      "consultas": 0,
+      "consultas": 1,
       "proyeccion": "",
       "ultimo_estado": "Buen día. Me puede dar el nivel de adblue que posee?",
       "hora_ultima_respuesta": "2026-12-29T09:12:38-03:00",
       "horometro": "1947"
+    },
+    {
+      "id": "BOT-20261229-140",
+      "reportado_por": "Salvador Araya",
+      "hora": "2026-12-29T07:54:50-03:00",
+      "equipo": "Grúa",
+      "codigo": "Grúa Charles Juarez",
+      "hora_reporte": "2026-12-29T07:54:50-03:00",
+      "detalle": "Buen día estimados\nEquipo: Grúa \nCod.interno Charles Juarez\nHorometro: \nPatente: \nUsuario: Salvador Araya \nUbicacion: Chancado 10k entrada Sur (lado semáforo)\nDetalles: Se solicita aire para neumático por favor, ya que necesitamos trasladar el equipo por área mina",
+      "patente": "N/A",
+      "area": "Chancado 10k entrada Sur (lado semáforo)",
+      "usuario": "Salvador Araya",
+      "estado": "operativo",
+      "hora_operativo": "2026-12-29T09:12:16-03:00",
+      "declarado_por": "Rodrigo Meza",
+      "respuestas": 1,
+      "consultas": 0,
+      "proyeccion": "",
+      "ultimo_estado": "Equipo quedó operativo",
+      "hora_ultima_respuesta": "2026-12-29T09:12:16-03:00",
+      "horometro": ""
     }
   ]
 }
