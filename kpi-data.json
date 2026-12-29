@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-29T16:26:32-03:00",
+  "actualizado": "2026-12-29T17:50:54-03:00",
   "reportes": [
     {
       "id": "BOT-20261125-002",
@@ -2807,7 +2807,7 @@
       "reportado_por": "Andrew Rojas",
       "hora": "2026-12-29T11:25:20-03:00",
       "equipo": "Excavadora",
-      "codigo": "Excavadora EXC-29",
+      "codigo": "EXA-20",
       "hora_reporte": "2026-12-29T11:25:20-03:00",
       "detalle": "Equipo requiere lubricación.",
       "patente": "N/A",
