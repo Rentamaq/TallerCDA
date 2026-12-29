@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-29T13:31:33-03:00",
+  "actualizado": "2026-12-29T16:26:32-03:00",
   "reportes": [
     {
       "id": "BOT-20261125-002",
@@ -2813,15 +2813,15 @@
       "patente": "N/A",
       "area": "Piscina 7000",
       "usuario": "Andrew Rojas",
-      "estado": "fuera de servicio",
-      "hora_operativo": null,
-      "declarado_por": "",
-      "respuestas": 1,
-      "consultas": 2,
+      "estado": "operativo",
+      "hora_operativo": "2026-12-29T16:17:34-03:00",
+      "declarado_por": "Rodrigo Meza",
+      "respuestas": 2,
+      "consultas": 4,
       "proyeccion": "Quedan 2 horas para su atención (Rodrigo Meza, 29 Dec 13:01 Chile)",
-      "ultimo_estado": "Quedan 2 horas para su atención",
+      "ultimo_estado": "Equipo operativo",
       "horometro": "2872",
-      "hora_ultima_respuesta": "2026-12-29T13:01:02-03:00"
+      "hora_ultima_respuesta": "2026-12-29T16:17:34-03:00"
     }
   ]
 }
