@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-29T12:26:10-03:00",
+  "actualizado": "2026-12-29T13:31:33-03:00",
   "reportes": [
     {
       "id": "BOT-20261125-002",
@@ -2731,14 +2731,14 @@
       "patente": "TZCB-95",
       "area": "",
       "usuario": "Sin registro",
-      "estado": "fuera de servicio",
-      "hora_operativo": null,
-      "declarado_por": "",
-      "respuestas": 1,
+      "estado": "operativo",
+      "hora_operativo": "2026-12-29T12:46:28-03:00",
+      "declarado_por": "Rodrigo Meza",
+      "respuestas": 2,
       "consultas": 2,
       "proyeccion": "2 horas para su atención (Rodrigo Meza, 29 Dec 10:32 Chile)",
-      "ultimo_estado": "2 horas para su atención",
-      "hora_ultima_respuesta": "2026-12-29T10:32:28-03:00"
+      "ultimo_estado": "Mexa-01 queda operativa por lo solicitado,también se realiza lubricacion al equipo.",
+      "hora_ultima_respuesta": "2026-12-29T12:46:28-03:00"
     },
     {
       "id": "BOT-20261229-138",
@@ -2816,12 +2816,12 @@
       "estado": "fuera de servicio",
       "hora_operativo": null,
       "declarado_por": "",
-      "respuestas": 0,
-      "consultas": 0,
-      "proyeccion": "",
-      "ultimo_estado": "Sin respuesta del taller al corte (29 dic 11:29).",
+      "respuestas": 1,
+      "consultas": 2,
+      "proyeccion": "Quedan 2 horas para su atención (Rodrigo Meza, 29 Dec 13:01 Chile)",
+      "ultimo_estado": "Quedan 2 horas para su atención",
       "horometro": "2872",
-      "hora_ultima_respuesta": null
+      "hora_ultima_respuesta": "2026-12-29T13:01:02-03:00"
     }
   ]
 }
