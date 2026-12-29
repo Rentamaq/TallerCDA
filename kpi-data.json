@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-28T18:26:24-03:00",
+  "actualizado": "2026-12-29T08:22:41-03:00",
   "reportes": [
     {
       "id": "BOT-20261125-002",
@@ -299,7 +299,7 @@
       "declarado_por": "",
       "hora_ultima_respuesta": "2026-12-14T15:25:00-03:00",
       "respuestas": 5,
-      "consultas": 11,
+      "consultas": 17,
       "proyeccion": "En taller externo, proyección de 14 días, hasta el 28 dic (Rene Luna, 14 dic 15:25).",
       "ultimo_estado": "En taller externo, proyección de 14 días; sigue fuera de servicio. Se vuelve a preguntar el 28 dic (Rene Luna, 14 dic 15:25)."
     },
@@ -2594,7 +2594,7 @@
       "hora_operativo": null,
       "declarado_por": "",
       "respuestas": 0,
-      "consultas": 0,
+      "consultas": 6,
       "proyeccion": "",
       "ultimo_estado": "Cmt-104 quedará fuera de servicio por ruido en componente de distribución."
     },
@@ -2672,10 +2672,11 @@
       "estado": "fuera de servicio",
       "hora_operativo": null,
       "declarado_por": "",
-      "respuestas": 0,
-      "consultas": 0,
-      "proyeccion": "",
-      "ultimo_estado": "Buen dia!! Ex11 tiene el espejo retrovisor en malas condiciones, como estan trabajando con tuberias y hay personal en el area personal de teck esta solicitando reponerlo oara seguridad de los implicados en la pega del dewatering\nSera posible reponerlo?\nGracias!"
+      "respuestas": 1,
+      "consultas": 4,
+      "proyeccion": "Se atendió equipo. Se debe realizar una mejora para la sujeción del espejo retrovisor. Esto quedará terminado mañana AM. (Rodrigo Meza, 28 Dec 18:34 Chile)",
+      "ultimo_estado": "Se atendió equipo. Se debe realizar una mejora para la sujeción del espejo retrovisor. Esto quedará terminado mañana AM.",
+      "hora_ultima_respuesta": "2026-12-28T18:34:48-03:00"
     },
     {
       "id": "BOT-20261228-135",
@@ -2688,15 +2689,15 @@
       "patente": "TZWS-81",
       "area": "Deposito Relaves",
       "usuario": "Andres Barraza",
-      "estado": "fuera de servicio",
-      "hora_operativo": null,
-      "declarado_por": "",
-      "respuestas": 0,
+      "estado": "operativo",
+      "hora_operativo": "2026-12-29T07:40:09-03:00",
+      "declarado_por": "Rodrigo Meza",
+      "respuestas": 1,
       "consultas": 1,
       "proyeccion": "",
-      "ultimo_estado": "Sin respuesta del taller al corte (28 dic 12:31).",
+      "ultimo_estado": "CAA-04 se retira operativo de taller por lo solicitado",
       "horometro": "",
-      "hora_ultima_respuesta": null
+      "hora_ultima_respuesta": "2026-12-29T07:40:09-03:00"
     },
     {
       "id": "BOT-20261228-136",
@@ -2713,7 +2714,7 @@
       "hora_operativo": null,
       "declarado_por": "",
       "respuestas": 1,
-      "consultas": 0,
+      "consultas": 1,
       "proyeccion": "",
       "ultimo_estado": "Buenas tardes estimado. Ese es depósito de agua para limpia parabrisas. No impide su funcionamiento",
       "hora_ultima_respuesta": "2026-12-28T17:55:19-03:00"
@@ -2733,9 +2734,28 @@
       "hora_operativo": null,
       "declarado_por": "",
       "respuestas": 0,
-      "consultas": 0,
+      "consultas": 1,
       "proyeccion": "",
       "ultimo_estado": "Buenas tardes\nEquipo: Mini Excavadora\nCod.interno MEXA 01\nHorometro: 1126\nPatente: Sp\nUsuario: Claudio Contreras\nUbicacion: Muro Poniente Deposito Relaves\nDetalles: Sin aire acondicionado"
+    },
+    {
+      "id": "BOT-20261229-138",
+      "reportado_por": "Sin registro",
+      "hora": "2026-12-29T06:47:26-03:00",
+      "equipo": "Camioneta Chevrolet Colorado Dcab Mt 4X4",
+      "codigo": "CMT-216",
+      "hora_reporte": "2026-12-29T06:47:26-03:00",
+      "detalle": "Buenas tardes\nEquipo: camioneta \nCod.interno 216\nHorometro: -\nPatente: Vprp20\nUsuario: Carlos miranda \nUbicacion: instalaciones \nDetalles: \n* camioneta con bateria mala, tiene mal olor y está botando líquido",
+      "patente": "VPRP-20",
+      "area": "",
+      "usuario": "Sin registro",
+      "estado": "fuera de servicio",
+      "hora_operativo": null,
+      "declarado_por": "",
+      "respuestas": 0,
+      "consultas": 0,
+      "proyeccion": "",
+      "ultimo_estado": "Buenas tardes\nEquipo: camioneta \nCod.interno 216\nHorometro: -\nPatente: Vprp20\nUsuario: Carlos miranda \nUbicacion: instalaciones \nDetalles: \n* camioneta con bateria mala, tiene mal olor y está botando líquido"
     }
   ]
 }
