@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-29T11:31:16-03:00",
+  "actualizado": "2026-12-29T12:26:10-03:00",
   "reportes": [
     {
       "id": "BOT-20261125-002",
@@ -2751,14 +2751,14 @@
       "patente": "VPRP-20",
       "area": "",
       "usuario": "Sin registro",
-      "estado": "fuera de servicio",
-      "hora_operativo": null,
-      "declarado_por": "",
-      "respuestas": 2,
+      "estado": "operativo",
+      "hora_operativo": "2026-12-29T11:55:18-03:00",
+      "declarado_por": "Rodrigo Meza",
+      "respuestas": 6,
       "consultas": 2,
       "proyeccion": "2 horas para su atención (Rodrigo Meza, 29 Dec 08:49 Chile)",
-      "ultimo_estado": "Se necesita que equipo baje a taller para realizar reparación .",
-      "hora_ultima_respuesta": "2026-12-29T09:32:31-03:00"
+      "ultimo_estado": "Cmt-216 queda operativa para retiro de taller.   \n- Se realiza  reemplazo de batería y chequeo a carga del alternador. \n- reemplazo de baliza, ya que la instalada no cumplía estándar. \n- chequeo a frenos en general.",
+      "hora_ultima_respuesta": "2026-12-29T12:12:19-03:00"
     },
     {
       "id": "BOT-20261229-139",
@@ -2771,14 +2771,14 @@
       "patente": "TZZX-69",
       "area": "Depósito relaves muro sur",
       "usuario": "bernardo González",
-      "estado": "fuera de servicio",
-      "hora_operativo": null,
-      "declarado_por": "",
-      "respuestas": 1,
+      "estado": "operativo",
+      "hora_operativo": "2026-12-29T11:50:24-03:00",
+      "declarado_por": "Rodrigo Meza",
+      "respuestas": 2,
       "consultas": 2,
       "proyeccion": "",
-      "ultimo_estado": "Buen día. Me puede dar el nivel de adblue que posee?",
-      "hora_ultima_respuesta": "2026-12-29T09:12:38-03:00",
+      "ultimo_estado": "Operativo",
+      "hora_ultima_respuesta": "2026-12-29T11:50:24-03:00",
       "horometro": "1947"
     },
     {
