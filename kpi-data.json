@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-30T16:23:00-03:00",
+  "actualizado": "2026-12-30T18:13:18-03:00",
   "reportes": [
     {
       "id": "BOT-20261125-002",
@@ -2849,21 +2849,21 @@
       "reportado_por": "Luis Riquelme",
       "hora": "2026-12-30T14:57:40-03:00",
       "equipo": "Excavadora",
-      "codigo": "Excavadora EXC-02",
+      "codigo": "EXA-02",
       "hora_reporte": "2026-12-30T14:57:40-03:00",
       "detalle": "Buenas tardes\nEquipo: Excavadora \nCódigo Interno: EXC-02\nHorometro: 4844\nPatente: -\nUsuario: Luis Riquelme\nUbicación: Piscina 7000\nDetalle: Equipo presenta error Código 376-5(1)",
       "patente": "N/A",
       "area": "Piscina 7000",
       "usuario": "Luis Riquelme",
-      "estado": "fuera de servicio",
-      "hora_operativo": null,
-      "declarado_por": "",
-      "respuestas": 1,
-      "consultas": 0,
+      "estado": "operativo",
+      "hora_operativo": "2026-12-30T17:26:43-03:00",
+      "declarado_por": "Juan Olivares",
+      "respuestas": 2,
+      "consultas": 3,
       "proyeccion": "Buenas tardes tiempo estimado de atención 2 horas . (30 dic 15:18 Chile)",
-      "ultimo_estado": "Buenas tardes tiempo estimado de atención 2 horas .",
+      "ultimo_estado": "Operativo bajo observación (Juan Olivares, 30 dic 17:26). El reporte venía con código EXC-02; el equipo correcto es la EXA-02.",
       "horometro": "4844",
-      "hora_ultima_respuesta": "2026-12-30T15:18:12-03:00"
+      "hora_ultima_respuesta": "2026-12-30T17:26:43-03:00"
     }
   ]
 }
