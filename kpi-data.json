@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-29T17:50:54-03:00",
+  "actualizado": "2026-12-30T08:24:44-03:00",
   "reportes": [
     {
       "id": "BOT-20261125-002",
@@ -2822,6 +2822,27 @@
       "ultimo_estado": "Equipo operativo",
       "horometro": "2872",
       "hora_ultima_respuesta": "2026-12-29T16:17:34-03:00"
+    },
+    {
+      "id": "BOT-20261230-142",
+      "reportado_por": "Sin registro",
+      "hora": "2026-12-30T07:29:49-03:00",
+      "equipo": "Camioneta Toyota Hilux Dcab Mt 4X4 2.4",
+      "codigo": "CMT-148",
+      "hora_reporte": "2026-12-30T07:29:49-03:00",
+      "detalle": "Buenos días\nEquipo: Camioneta\nCod.interno:  Cmt-148\nHorometro: 90554\nUsuario: Sebastián rojas\nUbicación: instalaciones faena\nDetalles: al frenar en pendiente suena un chirrido junto a un mal frenado en el momento",
+      "patente": "TXZZ-63",
+      "area": "Instalaciones faena",
+      "usuario": "Sebastián rojas",
+      "estado": "fuera de servicio",
+      "hora_operativo": null,
+      "declarado_por": "",
+      "respuestas": 1,
+      "consultas": 0,
+      "proyeccion": "",
+      "ultimo_estado": "Estimado buen día. \nEquipo cmt-148 favor bajar a taller para realizar chequeo al sistema de frenos.",
+      "horometro": "90554",
+      "hora_ultima_respuesta": "2026-12-30T08:20:47-03:00"
     }
   ]
 }
