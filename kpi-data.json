@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-30T08:24:44-03:00",
+  "actualizado": "2026-12-30T09:09:02-03:00",
   "reportes": [
     {
       "id": "BOT-20261125-002",
@@ -1898,14 +1898,14 @@
       "area": "",
       "usuario": "Víctor Ríos",
       "horometro": "5899",
-      "estado": "operativo",
-      "hora_operativo": "2026-12-16T16:42:30-03:00",
-      "declarado_por": "Ornella Rentamaq",
-      "hora_ultima_respuesta": "2026-12-16T16:42:30-03:00",
+      "estado": "fuera de servicio",
+      "hora_operativo": null,
+      "declarado_por": "",
+      "hora_ultima_respuesta": "2026-12-29T23:46:00-03:00",
       "respuestas": 6,
       "consultas": 26,
       "proyeccion": "",
-      "ultimo_estado": "Equipo operativo (Ornella Rentamaq, 16 dic 16:42). El 16 dic 08:47 se informó «equipo atendido fuera de servicio» y a las 15:31 que la oruga fue bajada a taller para reparación."
+      "ultimo_estado": "Fuera de servicio (informe FA-0284, Pedro Orrego, 29 dic 23:46): rotura de eslabón de cadena del tren de rodaje, con desgaste excesivo de eslabones y pasadores; requiere reemplazo completo de ambos. Detenida desde el 14-12-2026. Antes, el 16 dic 16:42, Ornella Rentamaq había informado «Equipo Operativo»."
     },
     {
       "id": "BOT-20261215-098",
