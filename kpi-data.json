@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-30T18:13:18-03:00",
+  "actualizado": "2026-12-30T18:25:47-03:00",
   "reportes": [
     {
       "id": "BOT-20261125-002",
@@ -2864,6 +2864,27 @@
       "ultimo_estado": "Operativo bajo observación (Juan Olivares, 30 dic 17:26). El reporte venía con código EXC-02; el equipo correcto es la EXA-02.",
       "horometro": "4844",
       "hora_ultima_respuesta": "2026-12-30T17:26:43-03:00"
+    },
+    {
+      "id": "BOT-20261230-144",
+      "reportado_por": "Sin registro",
+      "hora": "2026-12-30T17:28:52-03:00",
+      "equipo": "Excavadora John Deere 210G",
+      "codigo": "EXA-35",
+      "hora_reporte": "2026-12-30T17:28:52-03:00",
+      "detalle": "Buenos tardes\nEquipo: Excavadora\nCod.interno EXA-35\nHorometro: 4650\nPatente: \nUsuario: Cristian Castro\nUbicacion: MNO Parcela uno\nDetalles: Aire acondicionado no funciona",
+      "patente": "SCBB-71",
+      "area": "MNO Parcela uno",
+      "usuario": "Cristian Castro",
+      "estado": "fuera de servicio",
+      "hora_operativo": null,
+      "declarado_por": "",
+      "respuestas": 1,
+      "consultas": 0,
+      "proyeccion": "Estimado \nEquipo exa-35 \nSerá atendido a primera hora el día de mañana . (Juan Olivares, 30 dic 18:22 Chile)",
+      "ultimo_estado": "Estimado \nEquipo exa-35 \nSerá atendido a primera hora el día de mañana .",
+      "horometro": "4650",
+      "hora_ultima_respuesta": "2026-12-30T18:22:18-03:00"
     }
   ]
 }
