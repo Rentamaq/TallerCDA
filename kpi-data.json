@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-30T15:25:58-03:00",
+  "actualizado": "2026-12-30T16:23:00-03:00",
   "reportes": [
     {
       "id": "BOT-20261125-002",
@@ -769,11 +769,11 @@
       "estado": "operativo",
       "hora_operativo": "2026-12-06T15:22:49-03:00",
       "declarado_por": "Juan Olivares",
-      "hora_ultima_respuesta": "2026-12-06T15:22:49-03:00",
-      "respuestas": 2,
+      "hora_ultima_respuesta": "2026-12-30T15:46:40-03:00",
+      "respuestas": 3,
       "consultas": 4,
       "proyeccion": "Debe bajar a taller para evaluación. De 2 a 3 días.",
-      "ultimo_estado": "Lista y operativa por regeneración forzada de DPF, limpieza de conectores de inyectores y relleno de AdBlue. Favor coordinar su retiro de taller."
+      "ultimo_estado": "Estimados cmt-215 \nSe encuentra lista y operativa por cambio de 4 neumáticos nuevos más cambio de porta número mina abatible  . Favor coordinar su retiro de taller . Gracias"
     },
     {
       "id": "BOT-20261202-041",
@@ -2834,15 +2834,15 @@
       "patente": "TXZZ-63",
       "area": "Instalaciones faena",
       "usuario": "Sebastián rojas",
-      "estado": "fuera de servicio",
-      "hora_operativo": null,
-      "declarado_por": "",
-      "respuestas": 4,
+      "estado": "operativo",
+      "hora_operativo": "2026-12-30T16:18:57-03:00",
+      "declarado_por": "Juan Olivares",
+      "respuestas": 5,
       "consultas": 1,
       "proyeccion": "",
-      "ultimo_estado": "Buen día, la bajare en un momento",
+      "ultimo_estado": "Equipo \nCmt-148 \nSe encuentra lista y operativa por chequeo a sistema de frenos .",
       "horometro": "90554",
-      "hora_ultima_respuesta": "2026-12-30T09:06:11-03:00"
+      "hora_ultima_respuesta": "2026-12-30T16:18:57-03:00"
     },
     {
       "id": "BOT-20261230-143",
