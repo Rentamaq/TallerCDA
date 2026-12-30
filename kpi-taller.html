@@ -27,10 +27,11 @@
   header button.hb-main:hover{background:var(--brand-2-dark)}
   header button{background:transparent;border:1px solid rgba(255,255,255,.35);color:#fff;padding:7px 12px;border-radius:7px;cursor:pointer;font-size:13px}
   header button:hover{background:rgba(255,255,255,.1)}
-  nav{display:flex;gap:4px;padding:0 22px;background:var(--brand);border-top:1px solid rgba(255,255,255,.08)}
+  nav{display:flex;gap:4px;padding:0 22px;background:var(--brand);border-top:1px solid rgba(255,255,255,.08);flex-wrap:wrap}
   nav button{background:none;border:0;color:rgba(255,255,255,.7);padding:12px 16px;font-size:14px;cursor:pointer;border-bottom:3px solid transparent;font-weight:550}
   nav button.active{color:#fff;border-bottom-color:var(--brand-2)}
   nav .count{display:inline-block;min-width:20px;padding:1px 6px;margin-left:6px;border-radius:10px;background:var(--brand-2);color:#fff;font-size:12px}
+  nav .count.venc{background:var(--rev);color:#1a1400}
   main{padding:20px 22px 40px;max-width:1500px;margin:0 auto}
   .tab{display:none}.tab.active{display:block}
   .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px;margin-bottom:18px}
@@ -146,7 +147,7 @@
   .bars .be{font-size:11px;color:var(--ink-3);margin-top:2px;text-align:right}
   .toast{position:fixed;bottom:20px;right:20px;background:#1d1d1b;color:#fff;padding:10px 14px;border-radius:8px;font-size:13px;display:none;z-index:60}
   .note-src{font-size:12px;color:var(--ink-3);margin-top:6px}
-  @media (max-width:700px){ .pie-body{flex-direction:column} main{padding:14px} }
+  @media (max-width:700px){ .pie-body{flex-direction:column} main{padding:14px} nav{padding:0 10px} nav button{padding:10px 12px;font-size:13px} }
   header a.hb-link{color:#fff;text-decoration:none;border:1px solid rgba(255,255,255,.35);padding:7px 12px;border-radius:7px;font-size:13px}
   header a.hb-link:hover{background:rgba(255,255,255,.1)}
   .filters{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:16px}
@@ -175,10 +176,11 @@
   <button class="active" data-tab="t1">Reportes de fallas <span class="count" id="c1">0</span></button>
   <button data-tab="t2">Equipos operativos <span class="count" id="c2" style="background:var(--op)">0</span></button>
   <button data-tab="t3">Dashboard KPI</button>
+  <button data-tab="t4">Mantenciones vencidas <span class="count venc" id="c4">—</span></button>
 </nav>
 
 <main>
-  <div class="filters">
+  <div class="filters" id="periodoFiltro">
     <span class="lab">Período:</span>
     <div class="seg" id="fper">
       <button data-v="HOY">Hoy</button>
@@ -249,6 +251,30 @@
     </div>
     <div class="kpis" id="kpis"></div>
     <div class="pies" id="pies"></div>
+  </section>
+
+  <!-- ================= PESTAÑA 4: MANTENCIONES VENCIDAS ================= -->
+  <section class="tab" id="t4">
+    <div class="card">
+      <h2>Mantenciones vencidas</h2>
+      <div class="turno-meta" id="mvMeta">—</div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr>
+            <th>Código</th>
+            <th>Patente</th>
+            <th>Modelo</th>
+            <th>Faena</th>
+            <th>Última lectura</th>
+            <th>Fecha de lectura</th>
+            <th>Atraso</th>
+            <th>Programación de taller</th>
+          </tr></thead>
+          <tbody id="tb4"></tbody>
+        </table>
+      </div>
+      <div class="note-src">Son equipos con la mantención preventiva vencida. No se cuentan como fallas, fuera de servicio ni operativos.</div>
+    </div>
   </section>
 </main>
 <svg width="0" height="0" style="position:absolute"><defs><radialGradient id="shine" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#fff" stop-opacity=".28"/><stop offset=".6" stop-color="#fff" stop-opacity="0"/></radialGradient></defs></svg>
@@ -601,6 +627,8 @@ function render(){
 document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>{
   document.querySelectorAll("nav button").forEach(x=>x.classList.toggle("active",x===b));
   document.querySelectorAll(".tab").forEach(t=>t.classList.toggle("active",t.id===b.dataset.tab));
+  const filtro=document.getElementById("periodoFiltro");
+  if(filtro) filtro.style.display = b.dataset.tab==="t4" ? "none" : "";
 });
 document.querySelectorAll("#fper button").forEach(b=>b.onclick=()=>{ PER=b.dataset.v; document.querySelectorAll("#fper button").forEach(x=>x.classList.toggle("on",x===b)); render(); });
 document.getElementById("fq").oninput=render;
@@ -620,6 +648,50 @@ fetch("kpi-data.json?v="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():Pr
   .then(d=>{ DATA=Array.isArray(d)?{reportes:d}:d; render(); })
   .catch(()=>{ render(); document.getElementById("sub").textContent="No se pudo leer kpi-data.json"; });
 setInterval(render,60000);
+
+/* ---------- Mantenciones vencidas (archivo propio; no altera el resto del panel) ---------- */
+function fmtFechaSolo(v){
+  const m=String(v||"").trim().match(/^(\d{4})-(\d{2})-(\d{2})$/);
+  return m ? m[3]+"-"+m[2]+"-"+m[1] : (v?String(v):"—");
+}
+function fmtCorteChile(iso){
+  const d=new Date(iso);
+  if(!iso||isNaN(d)) return "";
+  const parts=new Intl.DateTimeFormat("en-GB",{timeZone:"America/Santiago",day:"2-digit",month:"2-digit",year:"numeric",hour:"2-digit",minute:"2-digit",hourCycle:"h23"}).formatToParts(d);
+  const g=t=>(parts.find(p=>p.type===t)||{}).value||"";
+  return g("day")+"-"+g("month")+"-"+g("year")+" "+g("hour")+":"+g("minute");
+}
+function pintarMantencionesError(){
+  const badge=document.getElementById("c4");
+  const meta=document.getElementById("mvMeta");
+  const tb=document.getElementById("tb4");
+  if(badge) badge.textContent="—";
+  if(meta) meta.textContent="No se pudieron leer las mantenciones vencidas";
+  if(tb) tb.innerHTML=`<tr><td colspan="8" class="empty-state">No se pudieron leer las mantenciones vencidas</td></tr>`;
+}
+function pintarMantenciones(data){
+  const eqs=Array.isArray(data&&data.equipos)?data.equipos:[];
+  const badge=document.getElementById("c4");
+  const meta=document.getElementById("mvMeta");
+  const tb=document.getElementById("tb4");
+  if(badge) badge.textContent=String(eqs.length);
+  const cuando=fmtCorteChile(data&&data.corte);
+  if(meta) meta.textContent=cuando?("Datos al "+cuando+", según correo de Esteban Durán"):"Datos según correo de Esteban Durán";
+  if(!tb) return;
+  tb.innerHTML = eqs.length ? eqs.map(e=>`<tr>
+      <td class="code">${esc(e.codigo||"—")}</td>
+      <td>${esc(e.patente||"—")}</td>
+      <td>${esc(e.modelo||"—")}</td>
+      <td>${esc(e.faena||"—")}</td>
+      <td>${esc(e.ultima_lectura||"—")}</td>
+      <td style="white-space:nowrap">${esc(fmtFechaSolo(e.fecha_lectura))}</td>
+      <td><span class="hrs h2">${esc(e.atraso||"—")}</span></td>
+      <td>${esc(e.programacion||"—")}</td></tr>`).join("")
+    : `<tr><td colspan="8" class="empty-state">No hay equipos con mantención vencida en este corte.</td></tr>`;
+}
+fetch("mantenciones-vencidas.json?v="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():Promise.reject(r.status))
+  .then(pintarMantenciones)
+  .catch(pintarMantencionesError);
 </script>
 </body>
 </html>

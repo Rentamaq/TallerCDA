@@ -1,0 +1,11 @@
+{
+  "corte": "2026-12-29T11:26:00-03:00",
+  "fuente": "Correo de Esteban Durán, «Andacollo - Mantenciones Atrasadas - (29-12-2026)»",
+  "equipos": [
+    {"codigo":"CMT-115","patente":"TKKL-17","modelo":"Toyota Hilux DCAB MT 4X4 2.4","faena":"Andacollo","ultima_lectura":"87.920 km","fecha_lectura":"2026-12-28","atraso":"826 km","programacion":"Sin fecha informada"},
+    {"codigo":"CMT-131","patente":"TSTT-50","modelo":"Chevrolet Colorado TD WT 2.8","faena":"Andacollo","ultima_lectura":"65.645 km","fecha_lectura":"2026-12-28","atraso":"386 km","programacion":"Sin fecha informada"},
+    {"codigo":"REX-24","patente":"TFRV-16","modelo":"Caterpillar 426F2","faena":"Andacollo","ultima_lectura":"4.690 h","fecha_lectura":"2026-12-22","atraso":"52 h","programacion":"En proceso de mantención (informado el 29-12)"},
+    {"codigo":"GH-05","patente":"RBLJ-87","modelo":"Manitou M-X 50-4 P","faena":"Andacollo","ultima_lectura":"2.381 h","fecha_lectura":"2026-12-21","atraso":"31 h","programacion":"Programada para el jueves 31-12"},
+    {"codigo":"CP-17","patente":"SXPK-55","modelo":"Mercedes-Benz Atego 3330","faena":"Galantas","ultima_lectura":"2.682 h","fecha_lectura":"2026-12-22","atraso":"5 h","programacion":"Fecha por confirmar"}
+  ]
+}
