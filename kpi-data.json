@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-30T09:09:02-03:00",
+  "actualizado": "2026-12-30T15:25:58-03:00",
   "reportes": [
     {
       "id": "BOT-20261125-002",
@@ -299,7 +299,7 @@
       "declarado_por": "",
       "hora_ultima_respuesta": "2026-12-29T09:31:35-03:00",
       "respuestas": 6,
-      "consultas": 19,
+      "consultas": 20,
       "proyeccion": "En taller externo, proyección de 14 días, hasta el 28 dic (Rene Luna, 14 dic 15:25).",
       "ultimo_estado": "cmt-77 continua en taller externo"
     },
@@ -2837,12 +2837,33 @@
       "estado": "fuera de servicio",
       "hora_operativo": null,
       "declarado_por": "",
+      "respuestas": 4,
+      "consultas": 1,
+      "proyeccion": "",
+      "ultimo_estado": "Buen día, la bajare en un momento",
+      "horometro": "90554",
+      "hora_ultima_respuesta": "2026-12-30T09:06:11-03:00"
+    },
+    {
+      "id": "BOT-20261230-143",
+      "reportado_por": "Luis Riquelme",
+      "hora": "2026-12-30T14:57:40-03:00",
+      "equipo": "Excavadora",
+      "codigo": "Excavadora EXC-02",
+      "hora_reporte": "2026-12-30T14:57:40-03:00",
+      "detalle": "Buenas tardes\nEquipo: Excavadora \nCódigo Interno: EXC-02\nHorometro: 4844\nPatente: -\nUsuario: Luis Riquelme\nUbicación: Piscina 7000\nDetalle: Equipo presenta error Código 376-5(1)",
+      "patente": "N/A",
+      "area": "Piscina 7000",
+      "usuario": "Luis Riquelme",
+      "estado": "fuera de servicio",
+      "hora_operativo": null,
+      "declarado_por": "",
       "respuestas": 1,
       "consultas": 0,
-      "proyeccion": "",
-      "ultimo_estado": "Estimado buen día. \nEquipo cmt-148 favor bajar a taller para realizar chequeo al sistema de frenos.",
-      "horometro": "90554",
-      "hora_ultima_respuesta": "2026-12-30T08:20:47-03:00"
+      "proyeccion": "Buenas tardes tiempo estimado de atención 2 horas . (30 dic 15:18 Chile)",
+      "ultimo_estado": "Buenas tardes tiempo estimado de atención 2 horas .",
+      "horometro": "4844",
+      "hora_ultima_respuesta": "2026-12-30T15:18:12-03:00"
     }
   ]
 }
