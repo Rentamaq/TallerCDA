@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-30T18:25:47-03:00",
+  "actualizado": "2026-12-31T10:34:57-03:00",
   "reportes": [
     {
       "id": "BOT-20261125-002",
@@ -2754,11 +2754,11 @@
       "estado": "operativo",
       "hora_operativo": "2026-12-29T11:55:18-03:00",
       "declarado_por": "Rodrigo Meza",
-      "respuestas": 6,
+      "respuestas": 7,
       "consultas": 2,
       "proyeccion": "2 horas para su atención (Rodrigo Meza, 29 Dec 08:49 Chile)",
-      "ultimo_estado": "Cmt-216 queda operativa para retiro de taller.   \n- Se realiza  reemplazo de batería y chequeo a carga del alternador. \n- reemplazo de baliza, ya que la instalada no cumplía estándar. \n- chequeo a frenos en general.",
-      "hora_ultima_respuesta": "2026-12-29T12:12:19-03:00"
+      "ultimo_estado": "Estimados\nEquipo cmt-216 \nSe retira de taller operativa por instalación de mica a baliza.",
+      "hora_ultima_respuesta": "2026-12-31T09:02:52-03:00"
     },
     {
       "id": "BOT-20261229-139",
@@ -2885,6 +2885,69 @@
       "ultimo_estado": "Estimado \nEquipo exa-35 \nSerá atendido a primera hora el día de mañana .",
       "horometro": "4650",
       "hora_ultima_respuesta": "2026-12-30T18:22:18-03:00"
+    },
+    {
+      "id": "BOT-20261231-145",
+      "reportado_por": "Sin registro",
+      "hora": "2026-12-31T09:43:17-03:00",
+      "equipo": "Excavadora Cat 320Gc",
+      "codigo": "EXA-39",
+      "hora_reporte": "2026-12-31T09:43:17-03:00",
+      "detalle": "Equipo: excavadora \nCod. Interno: EXA-39 \nPatente:\nHorómetro:\nUsuario: Felipe Parra \nÁrea de trabajo: dewatering \nDetalle de problema: pértiga mala y falta engrase",
+      "patente": "RJDL-87",
+      "area": "Dewatering",
+      "usuario": "Felipe Parra",
+      "estado": "fuera de servicio",
+      "hora_operativo": null,
+      "declarado_por": "",
+      "respuestas": 1,
+      "consultas": 0,
+      "proyeccion": "Equipo exa-39 tiempo estimado de chequeo 4 horas . (Juan Olivares, 31 dic 10:07 Chile)",
+      "ultimo_estado": "Equipo exa-39 tiempo estimado de chequeo 4 horas .",
+      "horometro": "",
+      "hora_ultima_respuesta": "2026-12-31T10:07:58-03:00"
+    },
+    {
+      "id": "BOT-20261231-146",
+      "reportado_por": "Sin registro",
+      "hora": "2026-12-31T10:04:18-03:00",
+      "equipo": "Camioneta Chevrolet Colorado D/Cab Mt 4X4",
+      "codigo": "CMT-184",
+      "hora_reporte": "2026-12-31T10:04:18-03:00",
+      "detalle": "Equipo: Camioneta\nCod. Interno: CMT 184\nPatente: VBWS-89\nKilometraje: 63936\nUsuario: Andres Pasten -  Andrea Valnzula\nÁrea de trabajo: Operaciones Deposito\nDetalle de problema: Check engine encendido y Perdida potencia motor *(se dejara en taller por el  fin de semana)*",
+      "patente": "VBWS-89",
+      "area": "Operaciones Deposito",
+      "usuario": "Andres Pasten - Andrea Valnzula",
+      "estado": "fuera de servicio",
+      "hora_operativo": null,
+      "declarado_por": "",
+      "respuestas": 0,
+      "consultas": 0,
+      "proyeccion": "",
+      "ultimo_estado": "Sin respuesta del taller al corte (31 dic 10:33).",
+      "horometro": "",
+      "hora_ultima_respuesta": null
+    },
+    {
+      "id": "BOT-20261231-147",
+      "reportado_por": "Sin registro",
+      "hora": "2026-12-31T10:26:40-03:00",
+      "equipo": "Excavadora Volvo Ec210Dl",
+      "codigo": "EX-14",
+      "hora_reporte": "2026-12-31T10:26:40-03:00",
+      "detalle": "Ex 14 volvo 210 \nHorometro ,9841\nCarlos concha\nMuro norte sector UV\nArroja falta de aceite de motor y el nivel esta bueno.",
+      "patente": "LJWG-79",
+      "area": "Muro norte sector UV",
+      "usuario": "Carlos Concha",
+      "estado": "fuera de servicio",
+      "hora_operativo": null,
+      "declarado_por": "",
+      "respuestas": 0,
+      "consultas": 0,
+      "proyeccion": "",
+      "ultimo_estado": "Sin respuesta del taller al corte (31 dic 10:33).",
+      "horometro": "9841",
+      "hora_ultima_respuesta": null
     }
   ]
 }
