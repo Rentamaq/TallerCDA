@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-31T13:32:42-03:00",
+  "actualizado": "2026-12-31T15:25:38-03:00",
   "reportes": [
     {
       "id": "BOT-20261125-002",
@@ -2900,12 +2900,12 @@
       "estado": "fuera de servicio",
       "hora_operativo": null,
       "declarado_por": "",
-      "respuestas": 1,
-      "consultas": 0,
-      "proyeccion": "Equipo exa-39 tiempo estimado de chequeo 4 horas . (Juan Olivares, 31 dic 10:07 Chile)",
-      "ultimo_estado": "Equipo exa-39 tiempo estimado de chequeo 4 horas .",
+      "respuestas": 2,
+      "consultas": 2,
+      "proyeccion": "Ya se engrase equipo . Falta cambiar pertica y baliza . \n2 horas para su termino de atención. (Juan Olivares, 31 dic 14:40 Chile)",
+      "ultimo_estado": "Ya se engrase equipo . Falta cambiar pertica y baliza . \n2 horas para su termino de atención.",
       "horometro": "",
-      "hora_ultima_respuesta": "2026-12-31T10:07:58-03:00"
+      "hora_ultima_respuesta": "2026-12-31T14:40:21-03:00"
     },
     {
       "id": "BOT-20261231-146",
