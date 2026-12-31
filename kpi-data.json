@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-31T15:25:38-03:00",
+  "actualizado": "2026-12-31T16:24:57-03:00",
   "reportes": [
     {
       "id": "BOT-20261125-002",
@@ -2897,15 +2897,15 @@
       "patente": "RJDL-87",
       "area": "Dewatering",
       "usuario": "Felipe Parra",
-      "estado": "fuera de servicio",
-      "hora_operativo": null,
-      "declarado_por": "",
-      "respuestas": 2,
+      "estado": "operativo",
+      "hora_operativo": "2026-12-31T16:16:45-03:00",
+      "declarado_por": "Juan Olivares",
+      "respuestas": 3,
       "consultas": 2,
       "proyeccion": "Ya se engrase equipo . Falta cambiar pertica y baliza . \n2 horas para su termino de atención. (Juan Olivares, 31 dic 14:40 Chile)",
-      "ultimo_estado": "Ya se engrase equipo . Falta cambiar pertica y baliza . \n2 horas para su termino de atención.",
+      "ultimo_estado": "Equipo exa-39 \nOperativo por cambio de pertica y baliza . Más engrase .",
       "horometro": "",
-      "hora_ultima_respuesta": "2026-12-31T14:40:21-03:00"
+      "hora_ultima_respuesta": "2026-12-31T16:16:45-03:00"
     },
     {
       "id": "BOT-20261231-146",
