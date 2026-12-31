@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-31T10:34:57-03:00",
+  "actualizado": "2026-12-31T12:39:56-03:00",
   "reportes": [
     {
       "id": "BOT-20261125-002",
@@ -2879,12 +2879,12 @@
       "estado": "fuera de servicio",
       "hora_operativo": null,
       "declarado_por": "",
-      "respuestas": 1,
+      "respuestas": 2,
       "consultas": 0,
-      "proyeccion": "Estimado \nEquipo exa-35 \nSerá atendido a primera hora el día de mañana . (Juan Olivares, 30 dic 18:22 Chile)",
-      "ultimo_estado": "Estimado \nEquipo exa-35 \nSerá atendido a primera hora el día de mañana .",
+      "proyeccion": "Equipo exa-35 \nFuera de servicio por corte de correa a/c más tensor de correa en mal estado . \nSe gestionará repuestos. (Juan Olivares, 31 dic 11:19 Chile)",
+      "ultimo_estado": "Equipo exa-35 \nFuera de servicio por corte de correa a/c más tensor de correa en mal estado . \nSe gestionará repuestos.",
       "horometro": "4650",
-      "hora_ultima_respuesta": "2026-12-30T18:22:18-03:00"
+      "hora_ultima_respuesta": "2026-12-31T11:19:08-03:00"
     },
     {
       "id": "BOT-20261231-145",
@@ -2939,15 +2939,15 @@
       "patente": "LJWG-79",
       "area": "Muro norte sector UV",
       "usuario": "Carlos Concha",
-      "estado": "fuera de servicio",
-      "hora_operativo": null,
-      "declarado_por": "",
-      "respuestas": 0,
+      "estado": "operativo",
+      "hora_operativo": "2026-12-31T11:41:22-03:00",
+      "declarado_por": "Juan Olivares",
+      "respuestas": 4,
       "consultas": 0,
-      "proyeccion": "",
-      "ultimo_estado": "Sin respuesta del taller al corte (31 dic 10:33).",
+      "proyeccion": "Equipo ex-14 \nTiempo estimado de atención \n1 hora . (Juan Olivares, 31 dic 11:17 Chile)",
+      "ultimo_estado": "Equipo \nEx-14 \nOperativo por su requerimiento.  Puede seguir operando.",
       "horometro": "9841",
-      "hora_ultima_respuesta": null
+      "hora_ultima_respuesta": "2026-12-31T11:41:22-03:00"
     }
   ]
 }
