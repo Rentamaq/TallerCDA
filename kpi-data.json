@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-31T16:24:57-03:00",
+  "actualizado": "2026-12-31T17:31:04-03:00",
   "reportes": [
     {
       "id": "BOT-20261125-002",
@@ -2593,11 +2593,11 @@
       "estado": "fuera de servicio",
       "hora_operativo": null,
       "declarado_por": "",
-      "respuestas": 1,
+      "respuestas": 2,
       "consultas": 6,
       "proyeccion": "Traslado a taller externo; consultar el regreso el 05 ene 2027 a las 15:30 Chile (Rene Luna, 29 dic 2026).",
-      "ultimo_estado": "Rene Luna, 29 dic 2026: trasladar CMT-104 a taller externo; sigue fuera de servicio. Se consultará el 05 ene 2027 a las 15:30 Chile si ya volvió.",
-      "hora_ultima_respuesta": "2026-12-29T08:38:24-03:00"
+      "ultimo_estado": "Equipo se encuentra fuera de servicio por el momento.  Se realizo pedido de repuestos. (Juan Olivares, 31 dic 2026 16:42 Chile). Rene Luna, 29 dic 2026: trasladar CMT-104 a taller externo; sigue fuera de servicio. Se consultará el 05 ene 2027 a las 15:30 Chile si ya volvió.",
+      "hora_ultima_respuesta": "2026-12-31T16:42:24-03:00"
     },
     {
       "id": "BOT-20261227-131",
@@ -2880,7 +2880,7 @@
       "hora_operativo": null,
       "declarado_por": "",
       "respuestas": 2,
-      "consultas": 0,
+      "consultas": 2,
       "proyeccion": "Equipo exa-35 \nFuera de servicio por corte de correa a/c más tensor de correa en mal estado . \nSe gestionará repuestos. (Juan Olivares, 31 dic 11:19 Chile)",
       "ultimo_estado": "Equipo exa-35 \nFuera de servicio por corte de correa a/c más tensor de correa en mal estado . \nSe gestionará repuestos.",
       "horometro": "4650",
