@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-31T17:31:04-03:00",
+  "actualizado": "2027-01-01T15:27:47-03:00",
   "reportes": [
     {
       "id": "BOT-20261125-002",
@@ -584,11 +584,11 @@
       "estado": "operativo",
       "hora_operativo": "2026-12-14T15:25:00-03:00",
       "declarado_por": "Rene Luna",
-      "hora_ultima_respuesta": "2026-12-14T15:25:00-03:00",
-      "respuestas": 5,
+      "hora_ultima_respuesta": "2027-01-01T14:59:55-03:00",
+      "respuestas": 6,
       "consultas": 39,
       "proyeccion": "5 horas para su reparación (Rodrigo Meza, 11 dic 09:10).",
-      "ultimo_estado": "Equipo operativo (Rene Luna, 14 dic 15:25)."
+      "ultimo_estado": "Estimados Equipo ex-06 operativo por su mantencion programada. (Juan Olivares, 1 ene 2027 14:59 Chile)"
     },
     {
       "id": "BOT-20261201-032",
@@ -808,14 +808,14 @@
       "area": "Planta, Trinchera Planta",
       "usuario": "Pedro Madariaga",
       "horometro": "4339",
-      "estado": "fuera de servicio",
-      "hora_operativo": null,
-      "declarado_por": "",
-      "hora_ultima_respuesta": "2026-12-21T12:17:29-03:00",
-      "respuestas": 6,
+      "estado": "operativo",
+      "hora_operativo": "2027-01-01T15:13:21-03:00",
+      "declarado_por": "Juan Olivares",
+      "hora_ultima_respuesta": "2027-01-01T15:13:21-03:00",
+      "respuestas": 7,
       "consultas": 10,
       "proyeccion": "Repuesto pedido por importación, proyección de 60 días, hasta el 12 feb 2027 (Rene Luna, 14 dic 15:25).",
-      "ultimo_estado": "Fuera de servicio, esperando repuesto pedido por importación; proyección de 60 días. Se vuelve a preguntar el 12 feb 2027 (Rene Luna, 14 dic 15:25). El 21 dic 12:17 se informó que por ahora no se puede realizar la desmovilización porque no hay cómo cubrir ese puesto; sigue fuera de servicio."
+      "ultimo_estado": "Estimados Equipo cf-28 se encuentra listo y operativo por instalación de cardan nuevo más cambio de balde más engrase completo del equipo . Favor gestionar su retiro de taller para liberar espacio Gracias. (Juan Olivares, 1 ene 2027 15:13 Chile)"
     },
     {
       "id": "BOT-20261203-043",
