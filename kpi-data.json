@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-01T17:31:33-03:00",
+  "actualizado": "2027-01-01T18:27:14-03:00",
   "reportes": [
     {
       "id": "BOT-20261125-002",
@@ -2963,12 +2963,12 @@
       "estado": "fuera de servicio",
       "hora_operativo": null,
       "declarado_por": "",
-      "respuestas": 0,
+      "respuestas": 1,
       "consultas": 0,
-      "proyeccion": "",
-      "ultimo_estado": "Sin respuesta del taller al corte (1 ene 17:30).",
+      "proyeccion": "Bajar el equipo antes del término de la jornada del 1 ene 2027 para el relleno de AdBlue; retiro en taller el 2 ene 2027 en horario AM (taller, 1 ene 17:55).",
+      "ultimo_estado": "Fuera de servicio. El 1 ene 2027 a las 17:55 el taller informó que los técnicos están en otro requerimiento y solicitó bajar el equipo antes del término de la jornada para el relleno de AdBlue; mañana lo pasan a retirar a taller en horario AM.",
       "horometro": "2211",
-      "hora_ultima_respuesta": null
+      "hora_ultima_respuesta": "2027-01-01T17:55:25-03:00"
     }
   ]
 }
